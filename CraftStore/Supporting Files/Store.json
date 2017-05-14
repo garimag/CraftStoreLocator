@@ -1,0 +1,10 @@
+{
+    "store" : {
+    "title" : "Michaels",
+    "address" : "San Jose",
+    "phone" : "4694636383",
+    "storehour" : "9-5",
+    "type" : "Michaels",
+    "coordinate" : "CLLocationCoordinate2D(latitude: 37.3639, longitude: -121.9289))"
+        }
+}
