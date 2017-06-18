@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list id="57199811-3cfe-4d77-bf88-bec0a0f5ed13" name="do not checkin" comment="do not checkin">
+      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/vcs.xml" />
+    </list>
+    <list default="true" id="1aaa5f2b-60d6-4c96-8c60-b8fd06f4115f" name="upgrade to swift 3.1" comment="upgrade to swift 3.1">
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/RxAlamofire.xcscheme" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/RxSwift.xcscheme" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxAlamofire/LICENSE.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxAlamofire/README.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxAlamofire/Sources/RxAlamofire.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/LICENSE.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/DataStructures/Bag.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/DataStructures/InfiniteSequence.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/DataStructures/PriorityQueue.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/DataStructures/Queue.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/DispatchQueue+Extensions.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/Platform.Darwin.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/Platform.Linux.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/Platform/RecursiveLock.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/README.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/AnyObserver.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Cancelable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/AsyncLock.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/Lock.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/LockOwnerType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/SynchronizedDisposeType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/SynchronizedOnType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/SynchronizedSubscribeType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Concurrency/SynchronizedUnsubscribeType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/ConnectableObservableType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/AnonymousDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/BinaryDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/BooleanDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/CompositeDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/Disposables.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/DisposeBag.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/DisposeBase.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/NopDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/RefCountDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/ScheduledDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/SerialDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/SingleAssignmentDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Disposables/SubscriptionDisposable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Errors.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Event.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Extensions/Bag+Rx.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Extensions/String+Rx.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/GroupedObservable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/ImmediateSchedulerType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/ObservableConvertibleType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/ObservableType+Extensions.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/ObservableType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/AddRef.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Amb.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/AnonymousObservable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Buffer.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Catch.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/CombineLatest+Collection.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/CombineLatest+arity.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/CombineLatest.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Concat.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ConnectableObservable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Debounce.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Debug.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/DefaultIfEmpty.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Deferred.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Delay.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/DelaySubscription.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/DistinctUntilChanged.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Do.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ElementAt.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Empty.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Error.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Filter.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Generate.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/GroupBy.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Just.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Map.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Merge.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Multicast.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Never.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ObserveOn.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ObserveOnSerialDispatchQueue.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Optional.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Producer.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Range.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Reduce.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/RefCount.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Repeat.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/RetryWhen.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Sample.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Scan.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Sequence.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ShareReplay1.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ShareReplay1WhileConnected.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/SingleAsync.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Sink.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Skip.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/SkipUntil.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/SkipWhile.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/StartWith.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/SubscribeOn.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Switch.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/SwitchIfEmpty.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Take.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/TakeLast.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/TakeUntil.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/TakeWhile.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Throttle.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Timeout.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Timer.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/ToArray.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Using.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Window.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/WithLatestFrom.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Zip+Collection.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Zip+arity.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Implementations/Zip.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Aggregate.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Binding.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Concurrency.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Creation.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Debug.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Multiple.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Single.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+StandardSequenceOperators.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observables/Observable+Time.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/ObserverType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observers/AnonymousObserver.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observers/ObserverBase.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Observers/TailRecursiveSink.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Reactive.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Rx.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/RxMutableBox.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/SchedulerType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/ConcurrentDispatchQueueScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/ConcurrentMainScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/CurrentThreadScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/HistoricalScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/HistoricalSchedulerTimeConverter.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/ImmediateScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/Internal/AnonymousInvocable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/Internal/DispatchQueueConfiguration.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/Internal/InvocableScheduledItem.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/Internal/InvocableType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/Internal/ScheduledItem.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/Internal/ScheduledItemType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/MainScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/OperationQueueScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/RecursiveScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/SchedulerServices+Emulation.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/SerialDispatchQueueScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/VirtualTimeConverterType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Schedulers/VirtualTimeScheduler.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Subjects/BehaviorSubject.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Subjects/PublishSubject.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Subjects/ReplaySubject.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Subjects/SubjectType.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/RxSwift/RxSwift/Subjects/Variable.swift" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxAlamofire/Info.plist" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxAlamofire/RxAlamofire-dummy.m" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxAlamofire/RxAlamofire-prefix.pch" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxAlamofire/RxAlamofire-umbrella.h" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxAlamofire/RxAlamofire.modulemap" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxAlamofire/RxAlamofire.xcconfig" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxSwift/Info.plist" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxSwift/RxSwift-dummy.m" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxSwift/RxSwift-prefix.pch" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxSwift/RxSwift-umbrella.h" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxSwift/RxSwift.modulemap" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/RxSwift/RxSwift.xcconfig" afterPath="" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/CraftStore.xcworkspace/xcuserdata/garimagupta.xcuserdatad/UserInterfaceState.xcuserstate" afterPath="$PROJECT_DIR$/CraftStore/CraftStore.xcworkspace/xcuserdata/garimagupta.xcuserdatad/UserInterfaceState.xcuserstate" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/CraftStore.xcodeproj/project.pbxproj" afterPath="$PROJECT_DIR$/CraftStore/CraftStore.xcodeproj/project.pbxproj" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/CraftStore/DataStore.swift" afterPath="$PROJECT_DIR$/CraftStore/CraftStore/DataStore.swift" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/CraftStore/Info.plist" afterPath="$PROJECT_DIR$/CraftStore/CraftStore/Info.plist" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/CraftStore/SearchViewController.swift" afterPath="$PROJECT_DIR$/CraftStore/CraftStore/SearchViewController.swift" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Podfile" afterPath="$PROJECT_DIR$/CraftStore/Podfile" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Podfile.lock" afterPath="$PROJECT_DIR$/CraftStore/Podfile.lock" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Manifest.lock" afterPath="$PROJECT_DIR$/CraftStore/Pods/Manifest.lock" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/project.pbxproj" afterPath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/project.pbxproj" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/Pods-CraftStore.xcscheme" afterPath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/Pods-CraftStore.xcscheme" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/Toast-Swift.xcscheme" afterPath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/Toast-Swift.xcscheme" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/xcschememanagement.plist" afterPath="$PROJECT_DIR$/CraftStore/Pods/Pods.xcodeproj/xcuserdata/garimagupta.xcuserdatad/xcschemes/xcschememanagement.plist" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-acknowledgements.markdown" afterPath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-acknowledgements.markdown" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-acknowledgements.plist" afterPath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-acknowledgements.plist" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-frameworks.sh" afterPath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-frameworks.sh" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.debug.xcconfig" afterPath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.debug.xcconfig" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.release.xcconfig" afterPath="$PROJECT_DIR$/CraftStore/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.release.xcconfig" />
+    </list>
+    <ignored path="craftstorelocator_ios.iws" />
+    <ignored path=".idea/workspace.xml" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CreatePatchCommitExecutor">
+    <option name="PATCH_PATH" value="" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FavoritesManager">
+    <favorites_list name="craftstorelocator_ios" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GradleLocalSettings">
+    <option name="externalProjectsViewState">
+      <projects_view />
+    </option>
+  </component>
+  <component name="ProjectFrameBounds">
+    <option name="y" value="23" />
+    <option name="width" value="1440" />
+    <option name="height" value="821" />
+  </component>
+  <component name="ProjectLevelVcsManager" settingsEditedManually="false">
+    <OptionsSetting value="true" id="Add" />
+    <OptionsSetting value="true" id="Remove" />
+    <OptionsSetting value="true" id="Checkout" />
+    <OptionsSetting value="true" id="Update" />
+    <OptionsSetting value="true" id="Status" />
+    <OptionsSetting value="true" id="Edit" />
+    <ConfirmationsSetting value="0" id="Add" />
+    <ConfirmationsSetting value="0" id="Remove" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+      <manualOrder />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scratches" />
+      <pane id="PackagesPane" />
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="craftstorelocator_ios" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="craftstorelocator_ios" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="craftstorelocator_ios" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="craftstorelocator_ios" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="craftstorelocator_ios" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="CraftStore" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="#org.jetbrains.idea.devkit.run.PluginConfigurationType" factoryName="Plugin">
+      <module name="" />
+      <option name="VM_PARAMETERS" value="-Xmx512m -Xms256m -XX:MaxPermSize=250m -ea" />
+      <option name="PROGRAM_PARAMETERS" />
+      <method />
+    </configuration>
+    <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android Application">
+      <module name="" />
+      <option name="DEPLOY" value="true" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="TARGET_SELECTION_MODE" value="SHOW_DIALOG" />
+      <option name="PREFERRED_AVD" value="" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="true" />
+      <option name="SKIP_NOOP_APK_INSTALLATIONS" value="true" />
+      <option name="FORCE_STOP_RUNNING_APP" value="true" />
+      <option name="DEBUGGER_TYPE" value="Java" />
+      <option name="USE_LAST_SELECTED_DEVICE" value="false" />
+      <option name="PREFERRED_AVD" value="" />
+      <Java />
+      <Profilers>
+        <option name="GAPID_DISABLE_PCS" value="false" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="AndroidTestRunConfigurationType" factoryName="Android Tests">
+      <module name="" />
+      <option name="TESTING_TYPE" value="0" />
+      <option name="INSTRUMENTATION_RUNNER_CLASS" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="EXTRA_OPTIONS" value="" />
+      <option name="TARGET_SELECTION_MODE" value="SHOW_DIALOG" />
+      <option name="PREFERRED_AVD" value="" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="true" />
+      <option name="SKIP_NOOP_APK_INSTALLATIONS" value="true" />
+      <option name="FORCE_STOP_RUNNING_APP" value="true" />
+      <option name="DEBUGGER_TYPE" value="Java" />
+      <option name="USE_LAST_SELECTED_DEVICE" value="false" />
+      <option name="PREFERRED_AVD" value="" />
+      <Java />
+      <Profilers>
+        <option name="GAPID_DISABLE_PCS" value="false" />
+      </Profilers>
+      <method />
+    </configuration>
+    <configuration default="true" type="Applet" factoryName="Applet">
+      <option name="HTML_USED" value="false" />
+      <option name="WIDTH" value="400" />
+      <option name="HEIGHT" value="300" />
+      <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
+      <module />
+      <method />
+    </configuration>
+    <configuration default="true" type="Application" factoryName="Application">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="VM_PARAMETERS" />
+      <option name="PROGRAM_PARAMETERS" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="ENABLE_SWING_INSPECTOR" value="false" />
+      <option name="ENV_VARIABLES" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <module name="" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="BashConfigurationType" factoryName="Bash">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="INTERPRETER_PATH" value="/bin/bash" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <module name="" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="GradleRunConfiguration" factoryName="Gradle">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list />
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <method />
+    </configuration>
+    <configuration default="true" type="JUnit" factoryName="JUnit">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <module name="" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="PACKAGE_NAME" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="METHOD_NAME" />
+      <option name="TEST_OBJECT" value="class" />
+      <option name="VM_PARAMETERS" value="-ea" />
+      <option name="PARAMETERS" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <option name="ENV_VARIABLES" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="singleModule" />
+      </option>
+      <envs />
+      <patterns />
+      <method />
+    </configuration>
+    <configuration default="true" type="JUnitTestDiscovery" factoryName="JUnit Test Discovery" changeList="All">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <module name="" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="PACKAGE_NAME" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="METHOD_NAME" />
+      <option name="TEST_OBJECT" value="class" />
+      <option name="VM_PARAMETERS" />
+      <option name="PARAMETERS" />
+      <option name="WORKING_DIRECTORY" />
+      <option name="ENV_VARIABLES" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="singleModule" />
+      </option>
+      <envs />
+      <patterns />
+      <method />
+    </configuration>
+    <configuration default="true" type="JarApplication" factoryName="JAR Application">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="Java Scratch" factoryName="Java Scratch">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <option name="SCRATCH_FILE_ID" value="0" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="VM_PARAMETERS" />
+      <option name="PROGRAM_PARAMETERS" />
+      <option name="WORKING_DIRECTORY" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="ENABLE_SWING_INSPECTOR" value="false" />
+      <option name="ENV_VARIABLES" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <module name="" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType" factoryName="Kotlin">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="VM_PARAMETERS" />
+      <option name="PROGRAM_PARAMETERS" />
+      <option name="WORKING_DIRECTORY" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <module name="craftstorelocator_ios" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType" factoryName="Kotlin script">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <option name="filePath" />
+      <option name="vmParameters" />
+      <option name="alternativeJrePath" />
+      <option name="programParameters" />
+      <option name="passParentEnvs" value="true" />
+      <option name="workingDirectory" />
+      <option name="isAlternativeJrePathEnabled" value="false" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="Remote" factoryName="Remote">
+      <option name="USE_SOCKET_TRANSPORT" value="true" />
+      <option name="SERVER_MODE" value="false" />
+      <option name="SHMEM_ADDRESS" value="javadebug" />
+      <option name="HOST" value="localhost" />
+      <option name="PORT" value="5005" />
+      <method />
+    </configuration>
+    <configuration default="true" type="TestNG" factoryName="TestNG">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <module name="" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="SUITE_NAME" />
+      <option name="PACKAGE_NAME" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="METHOD_NAME" />
+      <option name="GROUP_NAME" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="VM_PARAMETERS" value="-ea" />
+      <option name="PARAMETERS" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <option name="OUTPUT_DIRECTORY" />
+      <option name="ANNOTATION_TYPE" />
+      <option name="ENV_VARIABLES" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="singleModule" />
+      </option>
+      <option name="USE_DEFAULT_REPORTERS" value="false" />
+      <option name="PROPERTIES_FILE" />
+      <envs />
+      <properties />
+      <listeners />
+      <method />
+    </configuration>
+    <configuration default="true" type="TestNGTestDiscovery" factoryName="TestNG Test Discovery" changeList="All">
+      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
+      <module name="" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="SUITE_NAME" />
+      <option name="PACKAGE_NAME" />
+      <option name="MAIN_CLASS_NAME" />
+      <option name="METHOD_NAME" />
+      <option name="GROUP_NAME" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="VM_PARAMETERS" />
+      <option name="PARAMETERS" />
+      <option name="WORKING_DIRECTORY" />
+      <option name="OUTPUT_DIRECTORY" />
+      <option name="ANNOTATION_TYPE" />
+      <option name="ENV_VARIABLES" />
+      <option name="PASS_PARENT_ENVS" value="true" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="singleModule" />
+      </option>
+      <option name="USE_DEFAULT_REPORTERS" value="false" />
+      <option name="PROPERTIES_FILE" />
+      <envs />
+      <properties />
+      <listeners />
+      <method />
+    </configuration>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false">
+    <option name="remove_strategy" value="false" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1aaa5f2b-60d6-4c96-8c60-b8fd06f4115f" name="Default" comment="" />
+      <changelist id="57199811-3cfe-4d77-bf88-bec0a0f5ed13" name="do not checkin" comment="do not checkin" />
+      <created>1494741482241</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1494741482241</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Bootstraping iOS app from existing code">
+      <created>1494741827609</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1494741827609</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="0" y="23" width="1440" height="821" extended-state="6" />
+    <editor active="false" />
+    <layout>
+      <window_info id="Palette" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Palette&#9;" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Capture Analysis" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Maven Projects" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.5048011" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Capture Tool" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Designer" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.24964234" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="UI Designer" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+    </layout>
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="RECENTLY_FILTERED_USER_GROUPS">
+                <collection />
+              </option>
+              <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+                <collection />
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="Vcs.Log.UiProperties">
+    <option name="RECENTLY_FILTERED_USER_GROUPS">
+      <collection />
+    </option>
+    <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+      <collection />
+    </option>
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Bootstraping iOS app from existing code" />
+    <option name="LAST_COMMIT_MESSAGE" value="Bootstraping iOS app from existing code" />
+    <option name="PRESELECT_EXISTING_CHANGELIST" value="false" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager />
+    <watches-manager />
+  </component>
+</project>
