@@ -12,7 +12,6 @@ import CoreLocation
 import Alamofire
 import MessageUI
 import Toast_Swift
-import RxSwift
 
 class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationManagerDelegate, UITableViewDelegate, UITableViewDataSource, MFMailComposeViewControllerDelegate {
     

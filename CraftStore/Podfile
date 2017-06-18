@@ -11,5 +11,4 @@ pod 'Alamofire',
 :branch => 'master'
 
 pod 'Toast-Swift', '~> 2.0.0'
-pod 'RxAlamofire'
 end

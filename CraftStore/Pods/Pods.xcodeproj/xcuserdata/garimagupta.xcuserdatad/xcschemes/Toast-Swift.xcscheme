@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B2A1FF0ADDA47AD05D061B7BECFF3D30"
+               BlueprintIdentifier = "4294119E84179D6C243D86B0A9AA0D97"
                BuildableName = "Toast_Swift.framework"
                BlueprintName = "Toast-Swift"
                ReferencedContainer = "container:Pods.xcodeproj">
@@ -45,7 +45,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B2A1FF0ADDA47AD05D061B7BECFF3D30"
+            BlueprintIdentifier = "4294119E84179D6C243D86B0A9AA0D97"
             BuildableName = "Toast_Swift.framework"
             BlueprintName = "Toast-Swift"
             ReferencedContainer = "container:Pods.xcodeproj">

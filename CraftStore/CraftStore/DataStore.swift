@@ -23,9 +23,11 @@ class DataStore {
     let defaults = UserDefaults.standard
     
     func StoreUserSearch (recentSearchString: String) {
-        if let readStoredSearches : AnyObject? = defaults.object(forKey: SavedStringArray) as AnyObject?? {
-            array1 = readStoredSearches as! [String?]
-        }
+//        let readStoredSearches = defaults.object(forKey: SavedStringArray) as AnyObject
+//        if readStoredSearches != nil {
+//            array1 = readStoredSearches as! [String?]
+//        }
+        var array1 = defaults.object(forKey: SavedStringArray) as? [String] ?? [String]()
         array1.append(recentSearchString)
         savestring = array1 as [String?]
         defaults.set(savestring, forKey: SavedStringArray)
@@ -33,7 +35,9 @@ class DataStore {
     }
     
     func getUserSearch () -> [String]? {
-        if let readStoredSearches : AnyObject? = defaults.object(forKey: SavedStringArray) as AnyObject?? {
+        let readStoredSearches : AnyObject? = (defaults.object(forKey: SavedStringArray) as AnyObject??)!
+        if readStoredSearches != nil
+        {
             readRecentSearchArray = readStoredSearches! as! [NSString]
         }
         readRecentSearchArray.reverse()

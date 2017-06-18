@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "3DF9178868ED46BA6BCE6FE6F5214B4F"
+               BlueprintIdentifier = "31EFC746BF4C7ACD7234AC2E3D3754D2"
                BuildableName = "Pods_CraftStore.framework"
                BlueprintName = "Pods-CraftStore"
                ReferencedContainer = "container:Pods.xcodeproj">
@@ -45,7 +45,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "3DF9178868ED46BA6BCE6FE6F5214B4F"
+            BlueprintIdentifier = "31EFC746BF4C7ACD7234AC2E3D3754D2"
             BuildableName = "Pods_CraftStore.framework"
             BlueprintName = "Pods-CraftStore"
             ReferencedContainer = "container:Pods.xcodeproj">

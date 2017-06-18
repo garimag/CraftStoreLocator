@@ -14,16 +14,6 @@
 			<key>isShown</key>
 			<false/>
 		</dict>
-		<key>RxAlamofire.xcscheme</key>
-		<dict>
-			<key>isShown</key>
-			<false/>
-		</dict>
-		<key>RxSwift.xcscheme</key>
-		<dict>
-			<key>isShown</key>
-			<false/>
-		</dict>
 		<key>Toast-Swift.xcscheme</key>
 		<dict>
 			<key>isShown</key>
@@ -32,27 +22,17 @@
 	</dict>
 	<key>SuppressBuildableAutocreation</key>
 	<dict>
-		<key>0D0DB2D3672AD67F1F1FEE1E617EEE6B</key>
+		<key>31EFC746BF4C7ACD7234AC2E3D3754D2</key>
 		<dict>
 			<key>primary</key>
 			<true/>
 		</dict>
-		<key>3DF9178868ED46BA6BCE6FE6F5214B4F</key>
+		<key>4294119E84179D6C243D86B0A9AA0D97</key>
 		<dict>
 			<key>primary</key>
 			<true/>
 		</dict>
 		<key>88E9EC28B8B46C3631E6B242B50F4442</key>
-		<dict>
-			<key>primary</key>
-			<true/>
-		</dict>
-		<key>B2A1FF0ADDA47AD05D061B7BECFF3D30</key>
-		<dict>
-			<key>primary</key>
-			<true/>
-		</dict>
-		<key>B71C4E2E543EFC7FAB451972EEBE22DB</key>
 		<dict>
 			<key>primary</key>
 			<true/>
