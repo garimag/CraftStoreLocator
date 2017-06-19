@@ -53,6 +53,9 @@ class AckViewController: UIViewController, MFMailComposeViewControllerDelegate {
             moreItemName = More().feedbackConstant
             labelHeader.text = "Your feedback is valuable to us and we will appreciate any feedback you provide us."
             ackLabel.text = " to send feedback."
+        case "About Craft Store Locator":
+            moreItemName = More().aboutConstant
+            sendUsButton.isHidden = true
         default:
             moreItemName = More().helpConstant
             sendUsButton.isHidden = true

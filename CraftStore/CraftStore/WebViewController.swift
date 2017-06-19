@@ -19,6 +19,7 @@ class WebViewController: UIViewController {
         webView.center.x = view.center.x
         webView.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
         
+        let about = JSONFetcher().about
         let privacy = JSONFetcher().privacy
         let terms = JSONFetcher().terms
         let help = JSONFetcher().help
@@ -30,6 +31,9 @@ class WebViewController: UIViewController {
         case "Terms & Conditions":
             moreItemName = More().termsConstant
             url = NSURL (string: terms)!
+        case "About Craft Store Locator":
+            moreItemName = More().aboutConstant
+            url = NSURL (string: about)!
         case "Feedback":
             moreItemName = More().feedbackConstant
         default:

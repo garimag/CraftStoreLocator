@@ -12,6 +12,7 @@ import CoreLocation
 import Alamofire
 import MessageUI
 import Toast_Swift
+import Social
 
 class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationManagerDelegate, UITableViewDelegate, UITableViewDataSource, MFMailComposeViewControllerDelegate {
     
@@ -35,7 +36,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     var cityToDisplayInDetails: String = ""
     var stateToDisplayInDetails: String = ""
     var zipToDisplayInDetails: String = ""
-    let Array: NSArray = ["First","Second","Third","Fourth","Fifth"]
+    let Array: NSArray = ["First","Second","Third","Fourth","Fifth","Sixth"]
     var myTableView: UITableView!
     var stores = [Store]()
     var storesBeforeDraw = [Store]()
@@ -85,7 +86,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         //var imageShare = UIImage(named: #imageLiteral(resourceName: "Share"))
         //imageShare = imageShare?.imageWithRenderingMode(UIImageRenderingMode.AlwaysOriginal)
         leftNavigationItemButton = UIBarButtonItem(title: "List", style: .plain, target: self, action: #selector(leftBarButtonItemClicked))
-        //rightNavigationItemButton = UIBarButtonItem(image: #imageLiteral(resourceName: "Share"), style: .plain, target: self, action: #selector(rightBarButtonItemClicked))
+        rightNavigationItemButton = UIBarButtonItem(image: #imageLiteral(resourceName: "Share"), style: .plain, target: self, action: #selector(rightBarButtonItemClicked))
         //rightNavigationItemButton = UIBarButtonItem(title: "Filter", style: .plain, target: self, action: #selector(rightBarButtonItemClicked))
         
         navigationItem.titleView = mainSearchBar1
@@ -518,7 +519,31 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     }
     
     func rightBarButtonItemClicked() {
-        //ShareUsingEmail(subject: "Craft Stores Finder App", messageBody: "Hi, \n\n I found this app to conveniently search craft stores. Check it out! \n\n Search for \"Craft Store\" app App Store and look for this icon.")
+        let alertController = UIAlertController(title: "Share", message: nil, preferredStyle: UIAlertControllerStyle.actionSheet)
+        
+        let facebookAction = UIAlertAction(title: "Facebook", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+            let vc = SLComposeViewController(forServiceType:SLServiceTypeFacebook)
+            vc?.add(UIImage(named: "AppIcon.png")!)
+            vc?.add(URL(string: "https://appsto.re/us/uLJAjb.i"))
+            //vc?.setInitialText("Hi Friends,I found this awesome Craft Stores Locator app. Check it out on iPhone/iPad!")
+            self.present(vc!, animated: true, completion: nil)
+        })
+        alertController.addAction(facebookAction)
+        
+        let emailAction = UIAlertAction(title: "Email", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+            self.ShareUsingEmail(subject: "Craft Stores Finder App", messageBody: "Hi, \n\n I found this app to conveniently search craft stores. Check it out! \n\n https://appsto.re/us/uLJAjb.i")
+        })
+        alertController.addAction(emailAction)
+        
+        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+            print("Cancel button tapped")
+        })
+        alertController.addAction(cancelAction)
+        
+        present(alertController, animated: true, completion: nil)
+    }
+    
+    func filterButtonItemClicked() {
         let alertController = UIAlertController(title: "Filter", message: "By Store", preferredStyle: UIAlertControllerStyle.actionSheet)
         
         let michaelsAction = UIAlertAction(title: "Michaels", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in

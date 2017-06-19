@@ -12,7 +12,7 @@ class MoreViewController: UIViewController, UITableViewDelegate, UITableViewData
     
     @IBOutlet var moreTableView: UITableView!
     @IBOutlet var lblLogin: UILabel!
-    var moreTableViewItems = ["Feedback","Privacy Policy","Terms & Conditions","Help"]
+    var moreTableViewItems = ["Feedback","Rate the App","About Craft Store Locator","Privacy Policy","Terms & Conditions","Help"]
     let moreSegueIdentifier = "showMoreItemSegue"
     var valueToPass:String!
     let webViewSegueIdentifier = "WebViewSegue"
@@ -55,6 +55,12 @@ class MoreViewController: UIViewController, UITableViewDelegate, UITableViewData
         valueToPass = moreTableViewItems[row]
         if (row == 0) {
             self.performSegue(withIdentifier: moreSegueIdentifier, sender: self)
+        }
+        else if (row == 1) {
+            let url  = NSURL(string: "https://itunes.apple.com/us/app/craft-stores/id1231698260?ls=1&mt=8&action=write-review")
+            if UIApplication.shared.canOpenURL(url! as URL) == true  {
+                UIApplication.shared.openURL(url! as URL)
+            }
         }
         else {
             self.performSegue(withIdentifier: webViewSegueIdentifier, sender: self)

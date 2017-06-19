@@ -24,6 +24,7 @@ struct JSONFetcher {
     var privacy = "https://www.craftstorelocator.com/privacy.html"
     var terms = "https://www.craftstorelocator.com/terms.html"
     var help = "https://www.craftstorelocator.com/help.html"
+    var about = "https://www.craftstorelocator.com/about.html"
 }
 
 struct Color {
@@ -36,4 +37,5 @@ struct More {
     let termsConstant = "Terms & Conditions"
     let feedbackConstant = "Feedback"
     let helpConstant = "Help"
+    let aboutConstant = "About"
 }
