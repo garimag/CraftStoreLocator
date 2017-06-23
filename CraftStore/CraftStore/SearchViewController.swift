@@ -556,7 +556,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         })
         alertController.addAction(joannAction)
         
-        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertActionStyle.destructive, handler: {(alert :UIAlertAction!) in
             print("Cancel button tapped")
         })
         alertController.addAction(cancelAction)
