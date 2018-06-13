@@ -1,4 +1,4 @@
-node('iOS Node') {
+node{
 
     stage('Build') {
 
