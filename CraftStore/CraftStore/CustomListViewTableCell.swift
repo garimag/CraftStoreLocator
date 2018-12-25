@@ -14,7 +14,7 @@ class CustomListViewTableCell: UITableViewCell {
     var cellLabel: UILabel!
     
     init(frame: CGRect, title: String) {
-        super.init(style: UITableViewCellStyle.default, reuseIdentifier: "cell")
+        super.init(style: UITableViewCell.CellStyle.default, reuseIdentifier: "cell")
         
         cellLabel = UILabel(frame: CGRect(x: self.frame.width - 100, y: 10, width: 100.0, height: 40))
         
@@ -25,7 +25,7 @@ class CustomListViewTableCell: UITableViewCell {
         fatalError("init(coder:) has not been implemented")
     }
     
-    override init(style: UITableViewCellStyle, reuseIdentifier: String?) {
+    override init(style: UITableViewCell.CellStyle, reuseIdentifier: String?) {
         super.init(style: style, reuseIdentifier: reuseIdentifier)
     }
 }

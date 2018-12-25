@@ -1,10 +1,10 @@
 PODS:
-  - Alamofire (4.4.0)
-  - Toast-Swift (2.0.0)
+  - Alamofire (5.0.0.beta.1)
+  - Toast-Swift (4.0.1)
 
 DEPENDENCIES:
   - Alamofire (from `https://github.com/Alamofire/Alamofire.git`, branch `master`)
-  - Toast-Swift (~> 2.0.0)
+  - Toast-Swift (~> 4.0.0)
 
 EXTERNAL SOURCES:
   Alamofire:
@@ -13,13 +13,13 @@ EXTERNAL SOURCES:
 
 CHECKOUT OPTIONS:
   Alamofire:
-    :commit: b03b43cc381ec02eb9855085427186ef89055eef
+    :commit: 8ab8a2b537ce94ff7ef9117df087f8c6d8f8c088
     :git: https://github.com/Alamofire/Alamofire.git
 
 SPEC CHECKSUMS:
-  Alamofire: 4c2bf7fa03c4a626163606de0a417568c270575e
-  Toast-Swift: 5b2f8f720f7e78e48511f693df1f9c9a6e38a25a
+  Alamofire: 2ef6d6c984c5d21c366e9b41a9ae7dfee2b67a44
+  Toast-Swift: e42a638589a2f95036b4bb7626cfbdde7daf0393
 
-PODFILE CHECKSUM: 920e5c6bba24cf7bb8a689772b6f7f14634df447
+PODFILE CHECKSUM: ac883b3df7396616ba609d19de09e5427c582953
 
 COCOAPODS: 1.2.0

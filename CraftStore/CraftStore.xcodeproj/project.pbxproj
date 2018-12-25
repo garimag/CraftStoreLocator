@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9BF968E8FF7C6EEDB20A788C /* Pods_CraftStore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BDECD46015746A3729FEBD74 /* Pods_CraftStore.framework */; };
+		667D1204A11CA506C8CD75F3 /* Pods_CraftStore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 47368875D91D4CF3B9D555BA /* Pods_CraftStore.framework */; };
 		CA0E99031E7E35730082CB6E /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0E99021E7E35730082CB6E /* DataStore.swift */; };
 		CA0E99051E7EF9500082CB6E /* RecentSearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0E99041E7EF9500082CB6E /* RecentSearchViewController.swift */; };
 		CA0E99351E86413C0082CB6E /* ScreenSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0E99341E86413C0082CB6E /* ScreenSize.swift */; };
@@ -45,9 +45,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		7B52CAECEDED8418D69336DF /* Pods-CraftStore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CraftStore.debug.xcconfig"; path = "Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.debug.xcconfig"; sourceTree = "<group>"; };
-		BDECD46015746A3729FEBD74 /* Pods_CraftStore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CraftStore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		C12B36C5F3D3EBC1D50DD508 /* Pods-CraftStore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CraftStore.release.xcconfig"; path = "Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.release.xcconfig"; sourceTree = "<group>"; };
+		01CB5C437C828DA54EB1CB1A /* Pods-CraftStore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CraftStore.release.xcconfig"; path = "Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.release.xcconfig"; sourceTree = "<group>"; };
+		343939265C9026B42F6F1F9A /* Pods-CraftStore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CraftStore.debug.xcconfig"; path = "Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.debug.xcconfig"; sourceTree = "<group>"; };
+		47368875D91D4CF3B9D555BA /* Pods_CraftStore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CraftStore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA03C5AF21D1F62A001F7315 /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA0E99021E7E35730082CB6E /* DataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
 		CA0E99041E7EF9500082CB6E /* RecentSearchViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RecentSearchViewController.swift; sourceTree = "<group>"; };
 		CA0E99341E86413C0082CB6E /* ScreenSize.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenSize.swift; sourceTree = "<group>"; };
@@ -84,7 +85,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CABDD4A01E469921007FB1F4 /* MapKit.framework in Frameworks */,
-				9BF968E8FF7C6EEDB20A788C /* Pods_CraftStore.framework in Frameworks */,
+				667D1204A11CA506C8CD75F3 /* Pods_CraftStore.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,6 +99,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		86AA161996A6FD67D6A4010F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				343939265C9026B42F6F1F9A /* Pods-CraftStore.debug.xcconfig */,
+				01CB5C437C828DA54EB1CB1A /* Pods-CraftStore.release.xcconfig */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
 		CABDD4721E469651007FB1F4 = {
 			isa = PBXGroup;
 			children = (
@@ -106,7 +116,7 @@
 				CABDD4921E469651007FB1F4 /* CraftStoreTests */,
 				CABDD47C1E469651007FB1F4 /* Products */,
 				CABDD49E1E469921007FB1F4 /* Frameworks */,
-				FA8A91BC447CCC6F1A209F0D /* Pods */,
+				86AA161996A6FD67D6A4010F /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -160,19 +170,11 @@
 		CABDD49E1E469921007FB1F4 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				CA03C5AF21D1F62A001F7315 /* Alamofire.framework */,
 				CABDD49F1E469921007FB1F4 /* MapKit.framework */,
-				BDECD46015746A3729FEBD74 /* Pods_CraftStore.framework */,
+				47368875D91D4CF3B9D555BA /* Pods_CraftStore.framework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		FA8A91BC447CCC6F1A209F0D /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				7B52CAECEDED8418D69336DF /* Pods-CraftStore.debug.xcconfig */,
-				C12B36C5F3D3EBC1D50DD508 /* Pods-CraftStore.release.xcconfig */,
-			);
-			name = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -182,12 +184,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = CABDD4981E469651007FB1F4 /* Build configuration list for PBXNativeTarget "CraftStore" */;
 			buildPhases = (
-				15F0D1ABADA85C1DF23AE10A /* [CP] Check Pods Manifest.lock */,
+				66B0D97CF502CF201F3F7A18 /* [CP] Check Pods Manifest.lock */,
 				CABDD4771E469651007FB1F4 /* Sources */,
 				CABDD4781E469651007FB1F4 /* Frameworks */,
 				CABDD4791E469651007FB1F4 /* Resources */,
-				D9C11A2AB4DBA089EF56958F /* [CP] Embed Pods Frameworks */,
-				0137A58E4F8CE659B043F5F3 /* [CP] Copy Pods Resources */,
+				F880CB333B6D8B6078C5A57E /* [CP] Embed Pods Frameworks */,
+				DB9FA97F3AC58C137D8911CD /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -286,22 +288,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		0137A58E4F8CE659B043F5F3 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		15F0D1ABADA85C1DF23AE10A /* [CP] Check Pods Manifest.lock */ = {
+		66B0D97CF502CF201F3F7A18 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -316,7 +303,22 @@
 			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
-		D9C11A2AB4DBA089EF56958F /* [CP] Embed Pods Frameworks */ = {
+		DB9FA97F3AC58C137D8911CD /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F880CB333B6D8B6078C5A57E /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -435,7 +437,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -479,7 +481,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -490,7 +492,7 @@
 		};
 		CABDD4991E469651007FB1F4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7B52CAECEDED8418D69336DF /* Pods-CraftStore.debug.xcconfig */;
+			baseConfigurationReference = 343939265C9026B42F6F1F9A /* Pods-CraftStore.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
@@ -498,19 +500,19 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.narmade.craftstore;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "cc7546ee-c6c5-41d6-b817-7435fb6eeb95";
 				PROVISIONING_PROFILE_SPECIFIER = "Garima Development Provisioning Profile";
-				SWIFT_VERSION = 3.0;
+				SWIFT_VERSION = 4.2;
 			};
 			name = Debug;
 		};
 		CABDD49A1E469651007FB1F4 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C12B36C5F3D3EBC1D50DD508 /* Pods-CraftStore.release.xcconfig */;
+			baseConfigurationReference = 01CB5C437C828DA54EB1CB1A /* Pods-CraftStore.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
@@ -518,13 +520,13 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.narmade.craftstore;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "a4f22b87-76a4-451c-9a99-59b36d8747cd";
 				PROVISIONING_PROFILE_SPECIFIER = "Garima Prod Provisioning Profile";
-				SWIFT_VERSION = 3.0;
+				SWIFT_VERSION = 4.2;
 			};
 			name = Release;
 		};
@@ -537,7 +539,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.Garima.CraftStoreTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 3.0;
+				SWIFT_VERSION = 4.2;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CraftStore.app/CraftStore";
 			};
 			name = Debug;
@@ -551,7 +553,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.Garima.CraftStoreTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 3.0;
+				SWIFT_VERSION = 4.2;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CraftStore.app/CraftStore";
 			};
 			name = Release;

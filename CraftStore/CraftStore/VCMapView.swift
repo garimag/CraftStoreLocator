@@ -105,7 +105,15 @@ extension SearchViewController: MKMapViewDelegate, UIGestureRecognizerDelegate {
             mapView.isUserInteractionEnabled = true
             navigationBarItemsShow()
             resultLabel.isHidden = false
-            fetchAndShowForUserString(userInput: recentSearchData!)
+            if (readRecentSearchArray[indexPath.row] == "Current Location") {
+                updateCurrentLocation()
+                onCurrentLocationChanged()
+                currentLocationRequested = true
+                locationManager.startUpdatingLocation()
+            }
+            else {
+                fetchAndShowForUserString(userInput: recentSearchData!)
+            }
         }
         else if (tableView == myTableView) {
             if (indexPath.row == 2) {
@@ -197,7 +205,7 @@ extension SearchViewController: MKMapViewDelegate, UIGestureRecognizerDelegate {
             cell = tableView.dequeueReusableCell(withIdentifier: "MyCell", for: indexPath as IndexPath)
         }
         
-        cell.selectionStyle = UITableViewCellSelectionStyle.none
+        cell.selectionStyle = UITableViewCell.SelectionStyle.none
         return cell
     }
 

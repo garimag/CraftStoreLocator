@@ -54,7 +54,7 @@ class Store: NSObject, MKAnnotation {
         // annotation callout info button opens this mapItem in Maps app
     func mapItem() -> MKMapItem {
         let addressDictionary = [String(CNPostalAddressStreetKey): subtitle]
-        let placemark = MKPlacemark(coordinate: coordinate, addressDictionary: addressDictionary)
+        let placemark = MKPlacemark(coordinate: coordinate, addressDictionary: addressDictionary as! [String : Any])
         
         let mapItem = MKMapItem(placemark: placemark)
         mapItem.name = address

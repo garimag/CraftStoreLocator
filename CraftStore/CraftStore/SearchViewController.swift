@@ -100,6 +100,8 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         
         updateCurrentLocation()
         
+        DataStore().StoreUserSearch(recentSearchString: "Current Location")
+        
         let latitude = currentLocation.coordinate.latitude
         let longitude = currentLocation.coordinate.longitude
         
@@ -155,7 +157,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         //  Look through gesture recognizers to determine whether this region change is from user interaction
         if let gestureRecognizers = view.gestureRecognizers {
             for recognizer in gestureRecognizers {
-                if( recognizer.state == UIGestureRecognizerState.began || recognizer.state == UIGestureRecognizerState.ended ) {
+                if( recognizer.state == UIGestureRecognizer.State.began || recognizer.state == UIGestureRecognizer.State.ended ) {
                     print("map changed by user interaction")
                     return true
                 }
@@ -197,7 +199,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         }
     }
     
-    func hideDetailTableView() {
+    @objc func hideDetailTableView() {
         myTableView.removeFromSuperview()
     }
     
@@ -270,14 +272,14 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     // center map on location
     let regionRadius: CLLocationDistance = 1000
     func centerMapOnLocation(_ location: CLLocation) {
-        let coordinateRegion = MKCoordinateRegionMakeWithDistance(location.coordinate,
-                                                                  regionRadius * 20.0, regionRadius * 20.0)
+        let coordinateRegion = MKCoordinateRegion(center: location.coordinate,
+                                                  latitudinalMeters: regionRadius * 20.0, longitudinalMeters: regionRadius * 20.0)
         mapView.setRegion(coordinateRegion, animated: true)
     }
     
     func centerMapOnLocationUponTapOfCurrentLocation(_ location1: CLLocationCoordinate2D) {
-        let coordinateRegion = MKCoordinateRegionMakeWithDistance(location1,
-                                                                  regionRadius * 20.0, regionRadius * 20.0)
+        let coordinateRegion = MKCoordinateRegion(center: location1,
+                                                  latitudinalMeters: regionRadius * 20.0, longitudinalMeters: regionRadius * 20.0)
         mapView.setRegion(coordinateRegion, animated: true)
     }
     
@@ -301,17 +303,17 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     
     func zommToFitMapAnnotation() {
         let mapEdgePadding = UIEdgeInsets(top: 20, left: 20, bottom: 20, right: 20)
-        var zoomRect:MKMapRect = MKMapRectNull
+        var zoomRect:MKMapRect = MKMapRect.null
         for index in 0..<mapView.annotations.count {
             let annotation = mapView.annotations[index]
             if !((annotation.title)! == "My Location") {
-            let aPoint:MKMapPoint = MKMapPointForCoordinate(annotation.coordinate)
-            let rect:MKMapRect = MKMapRectMake(aPoint.x, aPoint.y, 0.1, 0.1)
+                let aPoint:MKMapPoint = MKMapPoint(annotation.coordinate)
+                let rect:MKMapRect = MKMapRect(x: aPoint.x, y: aPoint.y, width: 0.1, height: 0.1)
             
-            if MKMapRectIsNull(zoomRect) {
+            if zoomRect.isNull {
                 zoomRect = rect
             } else {
-                zoomRect = MKMapRectUnion(zoomRect, rect)
+                zoomRect = zoomRect.union(rect)
             }
         }
         }
@@ -379,12 +381,12 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         print("storesWithinAreaUrl")
         print(json)
         
-        let sessionManager = Alamofire.SessionManager.default
+        let sessionManager = Alamofire.Session.default
         sessionManager.session.getTasksWithCompletionHandler { dataTasks, uploadTasks, downloadTasks in dataTasks.forEach { $0.cancel() }
             uploadTasks.forEach { $0.cancel() }
             downloadTasks.forEach { $0.cancel() } }
         
-        Alamofire.request(strSearchUrl, method: .post, parameters: json, encoding: JSONEncoding.default, headers: nil)
+        AF.request(strSearchUrl, method: .post, parameters: json, encoding: JSONEncoding.default, headers: nil)
             .responseJSON{ response in
                 print("Alamo \(response.result)")
                 if let JSON = response.result.value {
@@ -469,7 +471,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
             JSONDataFetcherWithinArea(topRightCoordinate: topRightCoordinate, bottomLeftCoordinate: bottomLeftCoordinate, source: source)
         }
         else {
-            self.view.makeToast("Your search area is too big, please zoom in to search further.", duration: 3.0, position: .center)
+            //self.view.makeToast("Your search area is too big, please zoom in to search further.", duration: 3.0, position: .center)
         }
     }
     
@@ -495,7 +497,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         reverseGeocode(location: currentLocation)
     }
     
-    func leftBarButtonItemClicked() {
+    @objc func leftBarButtonItemClicked() {
         if(resultMode) {
             mapView.isHidden = true
             listTableView.isHidden = false
@@ -518,10 +520,10 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         resultMode = !resultMode
     }
     
-    func rightBarButtonItemClicked() {
-        let alertController = UIAlertController(title: "Share", message: nil, preferredStyle: UIAlertControllerStyle.actionSheet)
+    @objc func rightBarButtonItemClicked() {
+        let alertController = UIAlertController(title: "Share", message: nil, preferredStyle: UIAlertController.Style.actionSheet)
         
-        let facebookAction = UIAlertAction(title: "Facebook", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+        let facebookAction = UIAlertAction(title: "Facebook", style: UIAlertAction.Style.default, handler: {(alert :UIAlertAction!) in
             let vc = SLComposeViewController(forServiceType:SLServiceTypeFacebook)
             vc?.add(UIImage(named: "AppIcon.png")!)
             vc?.add(URL(string: "https://appsto.re/us/uLJAjb.i"))
@@ -530,12 +532,12 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         })
         alertController.addAction(facebookAction)
         
-        let emailAction = UIAlertAction(title: "Email", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+        let emailAction = UIAlertAction(title: "Email", style: UIAlertAction.Style.default, handler: {(alert :UIAlertAction!) in
             self.ShareUsingEmail(subject: "Craft Stores Finder App", messageBody: "Hi, \n\n I found this app to conveniently search craft stores. Check it out! \n\n https://appsto.re/us/uLJAjb.i")
         })
         alertController.addAction(emailAction)
         
-        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertActionStyle.destructive, handler: {(alert :UIAlertAction!) in
+        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertAction.Style.destructive, handler: {(alert :UIAlertAction!) in
             print("Cancel button tapped")
         })
         alertController.addAction(cancelAction)
@@ -544,19 +546,19 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     }
     
     func filterButtonItemClicked() {
-        let alertController = UIAlertController(title: "Filter", message: "By Store", preferredStyle: UIAlertControllerStyle.actionSheet)
+        let alertController = UIAlertController(title: "Filter", message: "By Store", preferredStyle: UIAlertController.Style.actionSheet)
         
-        let michaelsAction = UIAlertAction(title: "Michaels", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+        let michaelsAction = UIAlertAction(title: "Michaels", style: UIAlertAction.Style.default, handler: {(alert :UIAlertAction!) in
             print("Delete button tapped")
         })
         alertController.addAction(michaelsAction)
         
-        let joannAction = UIAlertAction(title: "Jo-Ann", style: UIAlertActionStyle.default, handler: {(alert :UIAlertAction!) in
+        let joannAction = UIAlertAction(title: "Jo-Ann", style: UIAlertAction.Style.default, handler: {(alert :UIAlertAction!) in
             print("OK button tapped")
         })
         alertController.addAction(joannAction)
         
-        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertActionStyle.destructive, handler: {(alert :UIAlertAction!) in
+        let cancelAction = UIAlertAction(title: "Cancel", style: UIAlertAction.Style.destructive, handler: {(alert :UIAlertAction!) in
             print("Cancel button tapped")
         })
         alertController.addAction(cancelAction)

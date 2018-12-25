@@ -23,7 +23,7 @@ class RecentSearchViewController: UIViewController, UITableViewDelegate, UITable
         recentSearchTable.dataSource = self
         recentSearchTable.center.x = self.view.center.x
         recentSearchTable.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
-        self.recentSearchTable.contentInset = UIEdgeInsetsMake(64,0,0,0);
+        self.recentSearchTable.contentInset = UIEdgeInsets(top: 64,left: 0,bottom: 0,right: 0);
     }
     
     override func viewDidAppear(_ animated: Bool) {
