@@ -4,6 +4,8 @@ pipeline {
     stages {
         stage('Build') {
             steps {
+                sh 'cd CraftStore'
+                sh 'echo $pwd'
                 sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=11.3"'
             }
         }
