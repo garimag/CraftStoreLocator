@@ -17,6 +17,8 @@ pipeline {
                 
                 checkout scm
                 
+                sh 'pwd'
+                
                 dir('CraftStore') {
                     sh 'pwd'
                 }
