@@ -16,6 +16,10 @@ pipeline {
                 ])*/
                 
                 checkout scm
+                
+                dir("CraftStore") {
+                    sh "pwd"
+                }
 
             // Build
             sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=11.3"'
