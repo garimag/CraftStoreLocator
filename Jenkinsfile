@@ -4,9 +4,19 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                sh 'cd CraftStore'
-                sh 'echo $pwd'
-                sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=11.3"'
+                checkout([
+                    $class: 'GitSCM',
+                    branches: [[name: 'master']],
+                    doGenerateSubmoduleConfigurations: false,
+                    extensions: [], submoduleCfg: [],
+                    userRemoteConfigs: [[
+                        name: 'git',
+                        url: 'git@bitbucket.org:hamaikai/craftstorelocator_ios.git'
+                    ]]
+                ])
+
+            // Build
+            sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=11.3"'
             }
         }
         stage('Test') {
