@@ -17,12 +17,12 @@ pipeline {
                 
                 checkout scm
                 
-                dir("CraftStore") {
-                    sh "pwd"
+                dir('CraftStore') {
+                    sh 'pwd'
                 }
 
             // Build
-            sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=11.3"'
+            sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=12.1"'
             }
         }
         stage('Test') {
