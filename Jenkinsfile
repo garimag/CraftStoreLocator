@@ -4,7 +4,16 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building..'
+                checkout([
+            $class: 'GitSCM',
+            branches: [[name: 'master']],
+            doGenerateSubmoduleConfigurations: false,
+            extensions: [], submoduleCfg: [],
+            userRemoteConfigs: [[
+                name: 'bitbucket',
+                url: 'git@bitbucket.org:hamaikai/craftstorelocator_ios.git'
+            ]]
+        ])
             }
         }
         stage('Test') {
