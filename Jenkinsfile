@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                checkout([
+                /*checkout([
                     $class: 'GitSCM',
                     branches: [[name: 'master']],
                     doGenerateSubmoduleConfigurations: false,
@@ -13,7 +13,9 @@ pipeline {
                         name: 'git',
                         url: 'git@bitbucket.org:hamaikai/craftstorelocator_ios.git'
                     ]]
-                ])
+                ])*/
+                
+                checkout scm
 
             // Build
             sh 'xcodebuild -scheme "CraftStore" -configuration "Debug" build test -destination "platform=iOS Simulator,name=iPhone 8,OS=11.3"'
