@@ -6,10 +6,8 @@ pipeline {
             steps {
                     checkout scm
                     sh 'pwd'
-            
-                    dir('CraftStore') {
-                        sh 'pwd'
-                    }
+                    sh 'cd CraftStore'
+                    sh 'pwd'
                   }
                }   
             stage('Build') {
