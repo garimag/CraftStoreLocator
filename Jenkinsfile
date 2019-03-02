@@ -10,7 +10,7 @@ node{
             extensions: [], submoduleCfg: [],
             userRemoteConfigs: [[
                 name: 'bitbucket',
-                url: 'https://garima1@bitbucket.org/hamaikai/craftstorelocator_ios.git'
+                url: 'git@bitbucket.org:hamaikai/craftstorelocator_ios.git'
             ]]
         ])
 
