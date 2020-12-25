@@ -96,22 +96,22 @@
                                     </tableViewCell>
                                 </prototypes>
                             </tableView>
-                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" adjustsImageWhenDisabled="NO" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="EYs-Yr-1kg">
-                                <rect key="frame" x="263" y="430" width="48" height="44"/>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" adjustsImageWhenDisabled="NO" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="EYs-Yr-1kg">
+                                <rect key="frame" x="279" y="445" width="29" height="29"/>
                                 <state key="normal" image="CurrentLocation"/>
                                 <connections>
                                     <action selector="currentLocationButtonClicked:" destination="v17-GS-bsq" eventType="touchUpInside" id="dmb-dn-FsD"/>
                                 </connections>
                             </button>
-                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" adjustsImageWhenDisabled="NO" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tpn-Lt-6UF" userLabel="Map Mode Button">
-                                <rect key="frame" x="263" y="386" width="50" height="44"/>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" adjustsImageWhenDisabled="NO" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tpn-Lt-6UF" userLabel="Map Mode Button">
+                                <rect key="frame" x="279" y="407" width="29" height="29"/>
                                 <state key="normal" image="SatelliteMode"/>
                                 <connections>
                                     <action selector="mapModeButtonTapped:" destination="v17-GS-bsq" eventType="touchUpInside" id="3Xv-th-OHf"/>
                                 </connections>
                             </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ucZ-Zf-2eR">
-                                <rect key="frame" x="0.0" y="0.0" width="320" height="33"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ucZ-Zf-2eR">
+                                <rect key="frame" x="0.0" y="74" width="320" height="0.0"/>
                                 <color key="backgroundColor" red="0.89411764705882346" green="0.95686274509803915" blue="0.9882352941176471" alpha="1" colorSpace="calibratedRGB"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <color key="textColor" red="0.113454363" green="0.3921568627" blue="0.0051410862829999997" alpha="1" colorSpace="calibratedRGB"/>
