@@ -7,375 +7,358 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0284401AD2BEE1FFA91BD2BC4E78D375 /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D18F4188DA7E80BCEEAC2D646F576D4 /* Response.swift */; };
-		03FC4A2F89ED315E272D017AB6BC1295 /* MultipartUpload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD6C060B6E836618B30E711B1FD5220 /* MultipartUpload.swift */; };
-		0C9C5997CF42B2882CBAA3D65F398BA8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 789FEE98D8DA8D167A6AC10F788F32A3 /* Foundation.framework */; };
-		12C01A8967E7D3C125DD7F2A3EE577AB /* SessionStateProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BE06382F113A07E118232592408572 /* SessionStateProvider.swift */; };
-		1CEB4B9576E128A08CBDC0FF2F2BFF16 /* AFError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417171381E8875F6D71FC470B4655605 /* AFError.swift */; };
-		1DA655EBD6A6EF162E1500984B528552 /* Toast-Swift-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1342E5A5F04DA0E9A8C8D3C91056FED9 /* Toast-Swift-dummy.m */; };
-		1ED88D6376FE180B204286D0EE77AF83 /* ParameterEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 785EE751961671D5FDE5346DE1F024A5 /* ParameterEncoder.swift */; };
-		1FF43122AA3F36310AC5B00775DB90D3 /* RequestAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7810B4A2B1833462EE905723E09753C3 /* RequestAdapter.swift */; };
-		24903B8E4925AE7FAB3C9992121661BC /* ParameterEncoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B03442AF86634C21FF201D9DA4F2C9 /* ParameterEncoding.swift */; };
-		27963FB04CE2FC16943DAD1BAC2308E3 /* HTTPHeaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B070CA63F65127D15365F816EB3BA8 /* HTTPHeaders.swift */; };
-		2D175C7FC4573B5A233059D50A8CC832 /* MultipartFormData.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED3DD89CC9E7172D0438A9B3D9CC9F70 /* MultipartFormData.swift */; };
-		2F55D6B84C8A7AB2225F4D1274AE89F1 /* ResponseSerialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = E659601D128D80F952D53658B8C863BF /* ResponseSerialization.swift */; };
-		351BC4D515C9762B7F11809C878A6994 /* Pods-CraftStore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3B292DC8C0CC4646B889C707E546DA58 /* Pods-CraftStore-dummy.m */; };
-		38DE951E4E13A99DC9CC67D532C86A97 /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 44B4C5EF04AF72A50CBFAFA7C8CB92B5 /* CFNetwork.framework */; };
-		469013458A705F77539DEE373173B75B /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F6DDED9580A7E0C6C2C45DF4B9AD68B /* Result.swift */; };
-		5B9AE586E201EBD6E622E45837FC95AB /* Request.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299839B786960B249C5CDC915E3A36D9 /* Request.swift */; };
-		5E906A431B11C9AF47928B1B7F6F7B3B /* Protector.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B248CF86CBC5BC16EBA31298A05C59 /* Protector.swift */; };
-		66F668DB539B370C1EE3C5ED683B7007 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 419DDBC3DE5F5F5925DDF5C984A67534 /* Notifications.swift */; };
-		6C04321950B4319D173C6D0BEDD82DD1 /* OperationQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0459C1B5E81EEAC765303BA4A214CAEF /* OperationQueue+Alamofire.swift */; };
-		6CC3D8B5E3CC8E896F96E648FDF8BF8F /* Toast-Swift-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B2251E850E0A0A42E7A48D2732629E35 /* Toast-Swift-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		77CF9E53DC77FF60F259AD320D45EF60 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 789FEE98D8DA8D167A6AC10F788F32A3 /* Foundation.framework */; };
-		942A96B8918C0173801ACB67FD10C95D /* Toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA8B3F500E5585A2277540CE26FA1D95 /* Toast.swift */; };
-		98A2FDAC6DF550FC90D7494ABCEF9A91 /* RequestTaskMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 389CA75DC0CCFA96778B2B013F25E235 /* RequestTaskMap.swift */; };
-		9F26A467EC1EDA140A701C34A6A7FAF8 /* Pods-CraftStore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9317CB81F78913DDE9306E09B277C23B /* Pods-CraftStore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		A5AF953B7F4A8AE6C0E3B343A794D2E7 /* URLSessionConfiguration+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D447684A13D0562CF38217D9C4EAF22 /* URLSessionConfiguration+Alamofire.swift */; };
-		BDEBD2CAED6F09F5D698940A05F5BA4D /* Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59EDABD93A3EFA9E895930111D04F219 /* Alamofire.swift */; };
-		C52C99008B051B8AC4B417859B0F7C35 /* NetworkReachabilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A971AD75EE27D080F5ABAEEDF2D64F7 /* NetworkReachabilityManager.swift */; };
-		CC7E18B39BCB654907114A8E89C9A6D6 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B86F38BD1ECBD31B7324235D3EF00F /* HTTPMethod.swift */; };
-		D4FA37804F68CC8CCBCD01306E2AB683 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 789FEE98D8DA8D167A6AC10F788F32A3 /* Foundation.framework */; };
-		D54B134B273849579F0BBAC6AA82E623 /* EventMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62B03AB850B8D089564603BAF0B380C0 /* EventMonitor.swift */; };
-		D686D3B34D77085248333133F2C689A8 /* Alamofire-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1806A7A67260965C20523D3DD09990ED /* Alamofire-dummy.m */; };
-		D7CFD7F95293857ED0EA4624A88573AD /* Alamofire-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 85C564EA97AF231B221001202C504E4C /* Alamofire-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		D8D4AEC4AA3AFA6CB9700486515AB17C /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4C94F9BFACDF1438FDC59BFD7A3029 /* Session.swift */; };
-		DFAE1412B5D887B5869FF874D600B1FF /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDA4FCDD5720C57B5E66C88B2A6311FA /* Validation.swift */; };
-		EDD18F4B75407C2F77964962DE74F163 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B29E773093D44B778DB74AC5663DA9EC /* QuartzCore.framework */; };
-		F168C957287E4B72AF35413363644EF3 /* RequestRetrier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93EB101853DBBA7D9FFF90DEDED99869 /* RequestRetrier.swift */; };
-		F76D583E10917C15064DA6317E8AFE55 /* ServerTrustEvaluation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99E27BCBAFA7FAA0203DD351DC79CC82 /* ServerTrustEvaluation.swift */; };
-		F797F3BAB0E9CC386F9CAFF72CE472F8 /* URLConvertible+URLRequestConvertible.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0FA493E2B54EA4A9F649917ADB14291 /* URLConvertible+URLRequestConvertible.swift */; };
-		F87C8BEDAC8E6241EA2A50D693120D40 /* DispatchQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35B8D836B60A754C9D70B304ABEE7A97 /* DispatchQueue+Alamofire.swift */; };
+		079F5235E63FAF4F4598AB5441685E8F /* HTTPHeaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = E07F1DAA7562C5AC30B5379304F69574 /* HTTPHeaders.swift */; };
+		0812FE310205D2F4AD5A2CB162BFD234 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BAD90ECEFBBAC8BAE89FD145C216A0A /* Foundation.framework */; };
+		08BB3774FCFBC500EE810375D2698A72 /* Toast-Swift-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B4DDB8A440F588C11E7FD3CE91BCAE8 /* Toast-Swift-dummy.m */; };
+		0FE521A88F3560D52E0DF68F426DE722 /* AFError.swift in Sources */ = {isa = PBXBuildFile; fileRef = D502323D816A88D8A0947D6289C3B6FB /* AFError.swift */; };
+		37651F44EEA80D79EB04710829EF298C /* Request.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F7D5B2BC6A40B2C660C5D965868680 /* Request.swift */; };
+		552C045D284B9FDA565E615462E6734E /* ParameterEncoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7EBD79067323749A0E73C0C8A1BCE2E /* ParameterEncoding.swift */; };
+		58961C9D696DFC48CDECE3722F8E2513 /* MultipartFormData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A276182CE2EB403278C4276BA980F709 /* MultipartFormData.swift */; };
+		5D4E2CEF74E6A7B4619A5FBE4FEA7DA2 /* Toast-Swift-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C2B2880198F1597A382251B26B6175C /* Toast-Swift-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6CC54E3770FCC1E0A43D5649BEB2FF43 /* ResponseSerialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF3DEAC48A14AABCD8A796B0D25F0CC /* ResponseSerialization.swift */; };
+		772E0B458482862751D67FBA00C8C848 /* RequestTaskMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = C663588539AD1A34DD26CE042E0A9FD7 /* RequestTaskMap.swift */; };
+		78D9CBF5BEF0789AB2EA85C66B8E0F23 /* NetworkReachabilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9464043EF6E39A55DB29D66821C470DA /* NetworkReachabilityManager.swift */; };
+		7B4D51A0EE69ACB8CB238BA945FB351C /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD8647F97C39C1AE307087D009DB35 /* Session.swift */; };
+		7D3F53DA48356B5E6F1029F09FAECA7D /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB3C46D202F2596646984BD868AE18C /* Response.swift */; };
+		804FD197397C0603DE62818A54C41A5A /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC9444F3BE307297823B1235B77F4045 /* CFNetwork.framework */; };
+		8A23873705966FC7DB2FC8AF9F788A67 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = F080545E7BE7D9DA8060F7EB719F3EA5 /* Notifications.swift */; };
+		8C7218FF276A3FE012E360B0A1150D3C /* OperationQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = B011DB04065B72807378B3E2ED24B9DD /* OperationQueue+Alamofire.swift */; };
+		8DE9F6A41E7BDED0A5E6EC7F6D300558 /* RequestRetrier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CF3623CD0B51A7641F333C100DB779 /* RequestRetrier.swift */; };
+		8EB01D1115A32190D8654254E6155AF8 /* MultipartUpload.swift in Sources */ = {isa = PBXBuildFile; fileRef = D83E1B5B6A5FB2953D7BE3C9014188BB /* MultipartUpload.swift */; };
+		8FEE537EEB77F291C865AD3E990ACBE7 /* RequestAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41659B2DD023D83BF9ABE1A136AD765 /* RequestAdapter.swift */; };
+		990CADC1AC0B84F0676AE8F39088568C /* Toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D71D40897C0D9B833945FA90BEB3272 /* Toast.swift */; };
+		9B7C421402F42B2ED090296512D1920C /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = F896910C9B3562DC74443CFD6BADA282 /* Result.swift */; };
+		A5DA29B33FC626EAE46D9C2BBB88E99A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BAD90ECEFBBAC8BAE89FD145C216A0A /* Foundation.framework */; };
+		A87B00D8F4C8DA12CCC904A389F2AE3C /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCC893E8683D0402723BA7EB90741E35 /* Validation.swift */; };
+		AB0AF46FCF2B1537859355332CD16C11 /* Pods-CraftStore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 16C3649BCE5D21F876473A9695D378DF /* Pods-CraftStore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AF7CB218848F9D1DF834963CD5BA2035 /* Pods-CraftStore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D1302C08CE01A450909BA4F5F9662699 /* Pods-CraftStore-dummy.m */; };
+		BBC2F1773ED9282D155C0F1811E47408 /* Protector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3752D353521D1F23BE39149A9AD8A6CA /* Protector.swift */; };
+		C4144DA78F5781332BC97CBB443ADC38 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BAD90ECEFBBAC8BAE89FD145C216A0A /* Foundation.framework */; };
+		CA2962FFD710185D5590EFD62ECAF474 /* ParameterEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84211F5750C2DEAEE5C7BFAADA6C4A3A /* ParameterEncoder.swift */; };
+		CA95705FB50DD1337E241F864B4500C8 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F9F46B78AC205946BA051E6E1272C3D /* HTTPMethod.swift */; };
+		CCD5B4B265F338786C0AA0E426CD6FD8 /* Alamofire-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DF5E8929B49D681C19D54E5EF2F8E435 /* Alamofire-dummy.m */; };
+		CF4EAA08630E35F126FCEAFC1CEDEDA7 /* DispatchQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EEE35F8E4B02A041FBA8FF5A2BBC8EF /* DispatchQueue+Alamofire.swift */; };
+		D53B39320DFDD10B87B60F06367BDB0D /* URLSessionConfiguration+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37938183E969D3633E8D2DE9330CB88E /* URLSessionConfiguration+Alamofire.swift */; };
+		D9910DFF89656388069F374F63F6FBB3 /* Alamofire-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B2F7C08DCFE5E4118A1D4148D208DD8B /* Alamofire-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DABD82E3A48C8E0B346ABA43E2D3792E /* ServerTrustEvaluation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36916F523A016DCDA2F16C5F434EABE9 /* ServerTrustEvaluation.swift */; };
+		E2C141F5DC418186A1181B85F2E9207F /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A01715264E7DBC061CF2449D0971EFE /* QuartzCore.framework */; };
+		EBCE2D485167E55B71FAEDCE6BAD66A9 /* EventMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34045846AF9FDF2AD446186A97898095 /* EventMonitor.swift */; };
+		F05DDBCFE01DA80DE5C1C8074B6C1C49 /* SessionStateProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F6E48FFA67D624758A7C126C240EE9 /* SessionStateProvider.swift */; };
+		F54CFF790E0BE4988846A707CE94CEAA /* Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFFEB56CADDCA8D91FB24D7C2E2A7F44 /* Alamofire.swift */; };
+		FB1F2CCAA85F68276DEC5796999F7648 /* URLConvertible+URLRequestConvertible.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9803AE8E754810DF03B6E60D4103339F /* URLConvertible+URLRequestConvertible.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		52AD31E404038622E8A437C6FC8E95AE /* PBXContainerItemProxy */ = {
+		0CE9B887BBE0A799E2EE509A903422C0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 4294119E84179D6C243D86B0A9AA0D97;
-			remoteInfo = "Toast-Swift";
-		};
-		EAF1933A39D37B5C67C0BD0568082FAA /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D114E0DD9FAF4C2E30A6306268FD1F67;
+			remoteGlobalIDString = C541ED81CF55E59A5A34652E6CAF7C0C;
 			remoteInfo = Alamofire;
+		};
+		5C33EECDCB30F76469007D8C028B8EED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD8B96941C8E3954A18BCB29AC2A9FC4;
+			remoteInfo = "Toast-Swift";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0459C1B5E81EEAC765303BA4A214CAEF /* OperationQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "OperationQueue+Alamofire.swift"; path = "Source/OperationQueue+Alamofire.swift"; sourceTree = "<group>"; };
-		058F1AA3779511F0935E51DB5ADCE190 /* Pods-CraftStore-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CraftStore-resources.sh"; sourceTree = "<group>"; };
-		0DDA14EB00CE6594A5DADB7EF999D9FA /* Toast-Swift.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; path = "Toast-Swift.modulemap"; sourceTree = "<group>"; };
-		131F1E50EBB2FFE11FDAAEC9E20B8D6F /* Toast_Swift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Toast_Swift.framework; path = "Toast-Swift.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
-		1342E5A5F04DA0E9A8C8D3C91056FED9 /* Toast-Swift-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Toast-Swift-dummy.m"; sourceTree = "<group>"; };
-		14BA3C0017DBBE3831528CF5E855DCEC /* Alamofire.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.xcconfig; sourceTree = "<group>"; };
-		1806A7A67260965C20523D3DD09990ED /* Alamofire-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Alamofire-dummy.m"; sourceTree = "<group>"; };
-		299839B786960B249C5CDC915E3A36D9 /* Request.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Request.swift; path = Source/Request.swift; sourceTree = "<group>"; };
-		2D66259BEFE9EBC6EDF10821F1947BA1 /* Alamofire.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; path = Alamofire.modulemap; sourceTree = "<group>"; };
-		3438B31786AF61CD4FF9097C4DC329D8 /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Alamofire.framework; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		35B8D836B60A754C9D70B304ABEE7A97 /* DispatchQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DispatchQueue+Alamofire.swift"; path = "Source/DispatchQueue+Alamofire.swift"; sourceTree = "<group>"; };
-		389CA75DC0CCFA96778B2B013F25E235 /* RequestTaskMap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestTaskMap.swift; path = Source/RequestTaskMap.swift; sourceTree = "<group>"; };
-		3B292DC8C0CC4646B889C707E546DA58 /* Pods-CraftStore-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CraftStore-dummy.m"; sourceTree = "<group>"; };
-		3D18F4188DA7E80BCEEAC2D646F576D4 /* Response.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Response.swift; path = Source/Response.swift; sourceTree = "<group>"; };
-		3D447684A13D0562CF38217D9C4EAF22 /* URLSessionConfiguration+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLSessionConfiguration+Alamofire.swift"; path = "Source/URLSessionConfiguration+Alamofire.swift"; sourceTree = "<group>"; };
-		3E4C94F9BFACDF1438FDC59BFD7A3029 /* Session.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Session.swift; path = Source/Session.swift; sourceTree = "<group>"; };
-		417171381E8875F6D71FC470B4655605 /* AFError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AFError.swift; path = Source/AFError.swift; sourceTree = "<group>"; };
-		419DDBC3DE5F5F5925DDF5C984A67534 /* Notifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Notifications.swift; path = Source/Notifications.swift; sourceTree = "<group>"; };
-		44B03442AF86634C21FF201D9DA4F2C9 /* ParameterEncoding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoding.swift; path = Source/ParameterEncoding.swift; sourceTree = "<group>"; };
-		44B4C5EF04AF72A50CBFAFA7C8CB92B5 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
-		4A11AF6A865DF8BA0F02B14582B6C71B /* Alamofire-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-prefix.pch"; sourceTree = "<group>"; };
-		4AD6C060B6E836618B30E711B1FD5220 /* MultipartUpload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartUpload.swift; path = Source/MultipartUpload.swift; sourceTree = "<group>"; };
-		55132DDF7023478AA771833E7C5D2F31 /* Pods-CraftStore.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; path = "Pods-CraftStore.modulemap"; sourceTree = "<group>"; };
-		57B070CA63F65127D15365F816EB3BA8 /* HTTPHeaders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPHeaders.swift; path = Source/HTTPHeaders.swift; sourceTree = "<group>"; };
-		59EDABD93A3EFA9E895930111D04F219 /* Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Alamofire.swift; path = Source/Alamofire.swift; sourceTree = "<group>"; };
-		62B03AB850B8D089564603BAF0B380C0 /* EventMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EventMonitor.swift; path = Source/EventMonitor.swift; sourceTree = "<group>"; };
-		632C479F1CE51AE908248BE5EF5BAFEB /* Toast-Swift.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Toast-Swift.xcconfig"; sourceTree = "<group>"; };
-		6A971AD75EE27D080F5ABAEEDF2D64F7 /* NetworkReachabilityManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkReachabilityManager.swift; path = Source/NetworkReachabilityManager.swift; sourceTree = "<group>"; };
-		72311CB1898BBEBF0E7C4126A8E26A0B /* Pods-CraftStore-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CraftStore-acknowledgements.plist"; sourceTree = "<group>"; };
-		72846EB1144D6FDB50E996F77CBC62A6 /* Pods-CraftStore-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CraftStore-frameworks.sh"; sourceTree = "<group>"; };
-		7810B4A2B1833462EE905723E09753C3 /* RequestAdapter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestAdapter.swift; path = Source/RequestAdapter.swift; sourceTree = "<group>"; };
-		785EE751961671D5FDE5346DE1F024A5 /* ParameterEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoder.swift; path = Source/ParameterEncoder.swift; sourceTree = "<group>"; };
-		789FEE98D8DA8D167A6AC10F788F32A3 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		7DC19916B14A2F4C8724820441E239BE /* Toast-Swift-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Toast-Swift-prefix.pch"; sourceTree = "<group>"; };
-		85C564EA97AF231B221001202C504E4C /* Alamofire-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-umbrella.h"; sourceTree = "<group>"; };
-		91B86F38BD1ECBD31B7324235D3EF00F /* HTTPMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPMethod.swift; path = Source/HTTPMethod.swift; sourceTree = "<group>"; };
-		9317CB81F78913DDE9306E09B277C23B /* Pods-CraftStore-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-CraftStore-umbrella.h"; sourceTree = "<group>"; };
-		93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		93EB101853DBBA7D9FFF90DEDED99869 /* RequestRetrier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestRetrier.swift; path = Source/RequestRetrier.swift; sourceTree = "<group>"; };
-		98E027440939CFFFC04B37F35B735B87 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		99E27BCBAFA7FAA0203DD351DC79CC82 /* ServerTrustEvaluation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerTrustEvaluation.swift; path = Source/ServerTrustEvaluation.swift; sourceTree = "<group>"; };
-		9B4D3876FBD62729DDBCBD4AF8457B95 /* Pods-CraftStore-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CraftStore-acknowledgements.markdown"; sourceTree = "<group>"; };
-		9F6DDED9580A7E0C6C2C45DF4B9AD68B /* Result.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Result.swift; path = Source/Result.swift; sourceTree = "<group>"; };
-		ABAAF6A29130DE1127C7DA1E36EE075D /* Pods-CraftStore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CraftStore.debug.xcconfig"; sourceTree = "<group>"; };
-		B2251E850E0A0A42E7A48D2732629E35 /* Toast-Swift-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Toast-Swift-umbrella.h"; sourceTree = "<group>"; };
-		B29E773093D44B778DB74AC5663DA9EC /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
-		BA8B3F500E5585A2277540CE26FA1D95 /* Toast.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Toast.swift; path = Toast/Toast.swift; sourceTree = "<group>"; };
-		C0B248CF86CBC5BC16EBA31298A05C59 /* Protector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Protector.swift; path = Source/Protector.swift; sourceTree = "<group>"; };
-		C4F510357BE166A27F08EFBDAE56E6CE /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		C6893653B2F3950E340C626E16870968 /* Pods_CraftStore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_CraftStore.framework; path = "Pods-CraftStore.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C88B28DEFE71D23E0F6FF133EEFC1D82 /* Pods-CraftStore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CraftStore.release.xcconfig"; sourceTree = "<group>"; };
-		E0FA493E2B54EA4A9F649917ADB14291 /* URLConvertible+URLRequestConvertible.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLConvertible+URLRequestConvertible.swift"; path = "Source/URLConvertible+URLRequestConvertible.swift"; sourceTree = "<group>"; };
-		E5BE06382F113A07E118232592408572 /* SessionStateProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionStateProvider.swift; path = Source/SessionStateProvider.swift; sourceTree = "<group>"; };
-		E659601D128D80F952D53658B8C863BF /* ResponseSerialization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ResponseSerialization.swift; path = Source/ResponseSerialization.swift; sourceTree = "<group>"; };
-		ED3DD89CC9E7172D0438A9B3D9CC9F70 /* MultipartFormData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartFormData.swift; path = Source/MultipartFormData.swift; sourceTree = "<group>"; };
-		EDA4FCDD5720C57B5E66C88B2A6311FA /* Validation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Validation.swift; path = Source/Validation.swift; sourceTree = "<group>"; };
-		EEBC7E2F8CDF6DB42C410AFDCB19060B /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		01E27D08EAF45E96DEAD498C471DA73F /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		06E60B8DF5ACB0174DA8858D0BB65B5F /* Alamofire.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.xcconfig; sourceTree = "<group>"; };
+		09F7D5B2BC6A40B2C660C5D965868680 /* Request.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Request.swift; path = Source/Request.swift; sourceTree = "<group>"; };
+		0D71D40897C0D9B833945FA90BEB3272 /* Toast.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Toast.swift; path = Toast/Toast.swift; sourceTree = "<group>"; };
+		16C3649BCE5D21F876473A9695D378DF /* Pods-CraftStore-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-CraftStore-umbrella.h"; sourceTree = "<group>"; };
+		20DD8647F97C39C1AE307087D009DB35 /* Session.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Session.swift; path = Source/Session.swift; sourceTree = "<group>"; };
+		24390EFD555DD124430DFF9724065945 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		29BCED9B82BB1061A70B03609097B151 /* Pods-CraftStore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CraftStore.debug.xcconfig"; sourceTree = "<group>"; };
+		2C6F39F4453F95F9403118F11646DED2 /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3108DF952C154E71EAD95DFA3137439E /* Pods-CraftStore.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-CraftStore.modulemap"; sourceTree = "<group>"; };
+		34045846AF9FDF2AD446186A97898095 /* EventMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EventMonitor.swift; path = Source/EventMonitor.swift; sourceTree = "<group>"; };
+		36916F523A016DCDA2F16C5F434EABE9 /* ServerTrustEvaluation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerTrustEvaluation.swift; path = Source/ServerTrustEvaluation.swift; sourceTree = "<group>"; };
+		3752D353521D1F23BE39149A9AD8A6CA /* Protector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Protector.swift; path = Source/Protector.swift; sourceTree = "<group>"; };
+		37938183E969D3633E8D2DE9330CB88E /* URLSessionConfiguration+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLSessionConfiguration+Alamofire.swift"; path = "Source/URLSessionConfiguration+Alamofire.swift"; sourceTree = "<group>"; };
+		3A577E6D038885E905AB230D0ED49BF5 /* Toast-Swift.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Toast-Swift.modulemap"; sourceTree = "<group>"; };
+		3A98196A1B1DC35CB8544B65F8E83BDD /* Toast-Swift-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Toast-Swift-prefix.pch"; sourceTree = "<group>"; };
+		3BAD90ECEFBBAC8BAE89FD145C216A0A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		42CF2A8039BB3CF182BB70B72407CCB2 /* Pods-CraftStore-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CraftStore-resources.sh"; sourceTree = "<group>"; };
+		43ADDF984376324B3337E485EC45DB16 /* Toast_Swift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Toast_Swift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A01715264E7DBC061CF2449D0971EFE /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
+		5B4DDB8A440F588C11E7FD3CE91BCAE8 /* Toast-Swift-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Toast-Swift-dummy.m"; sourceTree = "<group>"; };
+		67F6E48FFA67D624758A7C126C240EE9 /* SessionStateProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionStateProvider.swift; path = Source/SessionStateProvider.swift; sourceTree = "<group>"; };
+		6EEE35F8E4B02A041FBA8FF5A2BBC8EF /* DispatchQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DispatchQueue+Alamofire.swift"; path = "Source/DispatchQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		6F9F46B78AC205946BA051E6E1272C3D /* HTTPMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPMethod.swift; path = Source/HTTPMethod.swift; sourceTree = "<group>"; };
+		71AF056A68C3EEB3E2915B1FD9FAA393 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C2B2880198F1597A382251B26B6175C /* Toast-Swift-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Toast-Swift-umbrella.h"; sourceTree = "<group>"; };
+		7CF3DEAC48A14AABCD8A796B0D25F0CC /* ResponseSerialization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ResponseSerialization.swift; path = Source/ResponseSerialization.swift; sourceTree = "<group>"; };
+		84211F5750C2DEAEE5C7BFAADA6C4A3A /* ParameterEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoder.swift; path = Source/ParameterEncoder.swift; sourceTree = "<group>"; };
+		8E68C2EC07EE80D87EA1C82AAEB08B7E /* Alamofire.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Alamofire.modulemap; sourceTree = "<group>"; };
+		9464043EF6E39A55DB29D66821C470DA /* NetworkReachabilityManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkReachabilityManager.swift; path = Source/NetworkReachabilityManager.swift; sourceTree = "<group>"; };
+		96466003594CA774D7D668062835D32A /* Alamofire-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-prefix.pch"; sourceTree = "<group>"; };
+		9803AE8E754810DF03B6E60D4103339F /* URLConvertible+URLRequestConvertible.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLConvertible+URLRequestConvertible.swift"; path = "Source/URLConvertible+URLRequestConvertible.swift"; sourceTree = "<group>"; };
+		98BDAFAD931A32410F578F8D14ABA776 /* Pods_CraftStore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CraftStore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F42C3D76DAA038C7B2A88108F6DA943 /* Toast-Swift.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Toast-Swift.xcconfig"; sourceTree = "<group>"; };
+		A1C6A210FBED5B2C229EA02517982B79 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A276182CE2EB403278C4276BA980F709 /* MultipartFormData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartFormData.swift; path = Source/MultipartFormData.swift; sourceTree = "<group>"; };
+		A2CF3623CD0B51A7641F333C100DB779 /* RequestRetrier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestRetrier.swift; path = Source/RequestRetrier.swift; sourceTree = "<group>"; };
+		B011DB04065B72807378B3E2ED24B9DD /* OperationQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "OperationQueue+Alamofire.swift"; path = "Source/OperationQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		B2F7C08DCFE5E4118A1D4148D208DD8B /* Alamofire-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-umbrella.h"; sourceTree = "<group>"; };
+		BDB3C46D202F2596646984BD868AE18C /* Response.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Response.swift; path = Source/Response.swift; sourceTree = "<group>"; };
+		C09F58B97D0AF514E35D0F06D4DB4650 /* Pods-CraftStore-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CraftStore-acknowledgements.plist"; sourceTree = "<group>"; };
+		C6080ED8BD4D5B5F535BDFDC196EFD4A /* Pods-CraftStore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CraftStore.release.xcconfig"; sourceTree = "<group>"; };
+		C663588539AD1A34DD26CE042E0A9FD7 /* RequestTaskMap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestTaskMap.swift; path = Source/RequestTaskMap.swift; sourceTree = "<group>"; };
+		D1302C08CE01A450909BA4F5F9662699 /* Pods-CraftStore-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CraftStore-dummy.m"; sourceTree = "<group>"; };
+		D502323D816A88D8A0947D6289C3B6FB /* AFError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AFError.swift; path = Source/AFError.swift; sourceTree = "<group>"; };
+		D83E1B5B6A5FB2953D7BE3C9014188BB /* MultipartUpload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartUpload.swift; path = Source/MultipartUpload.swift; sourceTree = "<group>"; };
+		DCC893E8683D0402723BA7EB90741E35 /* Validation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Validation.swift; path = Source/Validation.swift; sourceTree = "<group>"; };
+		DF5E8929B49D681C19D54E5EF2F8E435 /* Alamofire-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Alamofire-dummy.m"; sourceTree = "<group>"; };
+		E07F1DAA7562C5AC30B5379304F69574 /* HTTPHeaders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPHeaders.swift; path = Source/HTTPHeaders.swift; sourceTree = "<group>"; };
+		E2F1C84330F64A1179297D408369120E /* Pods-CraftStore-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CraftStore-acknowledgements.markdown"; sourceTree = "<group>"; };
+		E41659B2DD023D83BF9ABE1A136AD765 /* RequestAdapter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestAdapter.swift; path = Source/RequestAdapter.swift; sourceTree = "<group>"; };
+		E4B16B0C10C60BF46673C3EF30EDD896 /* Pods-CraftStore-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CraftStore-frameworks.sh"; sourceTree = "<group>"; };
+		E7EBD79067323749A0E73C0C8A1BCE2E /* ParameterEncoding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoding.swift; path = Source/ParameterEncoding.swift; sourceTree = "<group>"; };
+		F080545E7BE7D9DA8060F7EB719F3EA5 /* Notifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Notifications.swift; path = Source/Notifications.swift; sourceTree = "<group>"; };
+		F896910C9B3562DC74443CFD6BADA282 /* Result.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Result.swift; path = Source/Result.swift; sourceTree = "<group>"; };
+		FC9444F3BE307297823B1235B77F4045 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
+		FFFEB56CADDCA8D91FB24D7C2E2A7F44 /* Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Alamofire.swift; path = Source/Alamofire.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		1C1DFE24BD4131ACF2A7457CD1C5A8F0 /* Frameworks */ = {
+		6DB25ABAA30E997530C121BEB6D4EB65 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				77CF9E53DC77FF60F259AD320D45EF60 /* Foundation.framework in Frameworks */,
+				C4144DA78F5781332BC97CBB443ADC38 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B238AF401326E8DDA154744ACEECA57E /* Frameworks */ = {
+		85EF57E18617AFEFC6CDB07A71C5701C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C9C5997CF42B2882CBAA3D65F398BA8 /* Foundation.framework in Frameworks */,
-				EDD18F4B75407C2F77964962DE74F163 /* QuartzCore.framework in Frameworks */,
+				A5DA29B33FC626EAE46D9C2BBB88E99A /* Foundation.framework in Frameworks */,
+				E2C141F5DC418186A1181B85F2E9207F /* QuartzCore.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F386A941986379D4FA26287E3EF70F3D /* Frameworks */ = {
+		B8F9E480939CE67718D1C19A890122F2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				38DE951E4E13A99DC9CC67D532C86A97 /* CFNetwork.framework in Frameworks */,
-				D4FA37804F68CC8CCBCD01306E2AB683 /* Foundation.framework in Frameworks */,
+				804FD197397C0603DE62818A54C41A5A /* CFNetwork.framework in Frameworks */,
+				0812FE310205D2F4AD5A2CB162BFD234 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		122DA2E5084A4393C29BE363C764795C /* Frameworks */ = {
+		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				F50E85800E889287FEC5A6920DBA9546 /* iOS */,
+				4FEEB9DB10F065643D7DCE82AA94C5F7 /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		377A7B3C5FB18AB2C0612CCE2126A559 /* Support Files */ = {
+		19FFA8F9878E68550851BACA2EB92EAF /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				2D66259BEFE9EBC6EDF10821F1947BA1 /* Alamofire.modulemap */,
-				14BA3C0017DBBE3831528CF5E855DCEC /* Alamofire.xcconfig */,
-				1806A7A67260965C20523D3DD09990ED /* Alamofire-dummy.m */,
-				4A11AF6A865DF8BA0F02B14582B6C71B /* Alamofire-prefix.pch */,
-				85C564EA97AF231B221001202C504E4C /* Alamofire-umbrella.h */,
-				98E027440939CFFFC04B37F35B735B87 /* Info.plist */,
+				2C6F39F4453F95F9403118F11646DED2 /* Alamofire.framework */,
+				98BDAFAD931A32410F578F8D14ABA776 /* Pods_CraftStore.framework */,
+				43ADDF984376324B3337E485EC45DB16 /* Toast_Swift.framework */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/Alamofire";
+			name = Products;
 			sourceTree = "<group>";
 		};
-		634CC5FE0CF58A2B12A5B49F820968D6 /* Pods-CraftStore */ = {
+		218A8D0104FA1E69BD38B27593891F2F /* Pods-CraftStore */ = {
 			isa = PBXGroup;
 			children = (
-				EEBC7E2F8CDF6DB42C410AFDCB19060B /* Info.plist */,
-				55132DDF7023478AA771833E7C5D2F31 /* Pods-CraftStore.modulemap */,
-				9B4D3876FBD62729DDBCBD4AF8457B95 /* Pods-CraftStore-acknowledgements.markdown */,
-				72311CB1898BBEBF0E7C4126A8E26A0B /* Pods-CraftStore-acknowledgements.plist */,
-				3B292DC8C0CC4646B889C707E546DA58 /* Pods-CraftStore-dummy.m */,
-				72846EB1144D6FDB50E996F77CBC62A6 /* Pods-CraftStore-frameworks.sh */,
-				058F1AA3779511F0935E51DB5ADCE190 /* Pods-CraftStore-resources.sh */,
-				9317CB81F78913DDE9306E09B277C23B /* Pods-CraftStore-umbrella.h */,
-				ABAAF6A29130DE1127C7DA1E36EE075D /* Pods-CraftStore.debug.xcconfig */,
-				C88B28DEFE71D23E0F6FF133EEFC1D82 /* Pods-CraftStore.release.xcconfig */,
+				A1C6A210FBED5B2C229EA02517982B79 /* Info.plist */,
+				3108DF952C154E71EAD95DFA3137439E /* Pods-CraftStore.modulemap */,
+				E2F1C84330F64A1179297D408369120E /* Pods-CraftStore-acknowledgements.markdown */,
+				C09F58B97D0AF514E35D0F06D4DB4650 /* Pods-CraftStore-acknowledgements.plist */,
+				D1302C08CE01A450909BA4F5F9662699 /* Pods-CraftStore-dummy.m */,
+				E4B16B0C10C60BF46673C3EF30EDD896 /* Pods-CraftStore-frameworks.sh */,
+				42CF2A8039BB3CF182BB70B72407CCB2 /* Pods-CraftStore-resources.sh */,
+				16C3649BCE5D21F876473A9695D378DF /* Pods-CraftStore-umbrella.h */,
+				29BCED9B82BB1061A70B03609097B151 /* Pods-CraftStore.debug.xcconfig */,
+				C6080ED8BD4D5B5F535BDFDC196EFD4A /* Pods-CraftStore.release.xcconfig */,
 			);
 			name = "Pods-CraftStore";
 			path = "Target Support Files/Pods-CraftStore";
 			sourceTree = "<group>";
 		};
-		7DB346D0F39D3F0E887471402A8071AB = {
+		351FC1C93DCAF9387D1FA3E2D593D2F4 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */,
-				122DA2E5084A4393C29BE363C764795C /* Frameworks */,
-				E759A806DB30742F445E7F73AEC43D9F /* Pods */,
-				847C4694EA1EFF6E09E2B256FE7EFEA4 /* Products */,
-				CC7EB2BF58AE4DC05B3405136BCE8445 /* Targets Support Files */,
+				C87234E6337F8745255C85E21581A105 /* Alamofire */,
+				4C9580976C886B1DB1968C4766E81578 /* Toast-Swift */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		4C9580976C886B1DB1968C4766E81578 /* Toast-Swift */ = {
+			isa = PBXGroup;
+			children = (
+				0D71D40897C0D9B833945FA90BEB3272 /* Toast.swift */,
+				F68AD5B5DDF41F2CE09CD4CC7044B14D /* Support Files */,
+			);
+			path = "Toast-Swift";
+			sourceTree = "<group>";
+		};
+		4FEEB9DB10F065643D7DCE82AA94C5F7 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				FC9444F3BE307297823B1235B77F4045 /* CFNetwork.framework */,
+				3BAD90ECEFBBAC8BAE89FD145C216A0A /* Foundation.framework */,
+				4A01715264E7DBC061CF2449D0971EFE /* QuartzCore.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		ADF2D8792607FF8B9FD744FACCEBFBBF /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				8E68C2EC07EE80D87EA1C82AAEB08B7E /* Alamofire.modulemap */,
+				06E60B8DF5ACB0174DA8858D0BB65B5F /* Alamofire.xcconfig */,
+				DF5E8929B49D681C19D54E5EF2F8E435 /* Alamofire-dummy.m */,
+				96466003594CA774D7D668062835D32A /* Alamofire-prefix.pch */,
+				B2F7C08DCFE5E4118A1D4148D208DD8B /* Alamofire-umbrella.h */,
+				01E27D08EAF45E96DEAD498C471DA73F /* Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Alamofire";
+			sourceTree = "<group>";
+		};
+		C87234E6337F8745255C85E21581A105 /* Alamofire */ = {
+			isa = PBXGroup;
+			children = (
+				D502323D816A88D8A0947D6289C3B6FB /* AFError.swift */,
+				FFFEB56CADDCA8D91FB24D7C2E2A7F44 /* Alamofire.swift */,
+				6EEE35F8E4B02A041FBA8FF5A2BBC8EF /* DispatchQueue+Alamofire.swift */,
+				34045846AF9FDF2AD446186A97898095 /* EventMonitor.swift */,
+				E07F1DAA7562C5AC30B5379304F69574 /* HTTPHeaders.swift */,
+				6F9F46B78AC205946BA051E6E1272C3D /* HTTPMethod.swift */,
+				A276182CE2EB403278C4276BA980F709 /* MultipartFormData.swift */,
+				D83E1B5B6A5FB2953D7BE3C9014188BB /* MultipartUpload.swift */,
+				9464043EF6E39A55DB29D66821C470DA /* NetworkReachabilityManager.swift */,
+				F080545E7BE7D9DA8060F7EB719F3EA5 /* Notifications.swift */,
+				B011DB04065B72807378B3E2ED24B9DD /* OperationQueue+Alamofire.swift */,
+				84211F5750C2DEAEE5C7BFAADA6C4A3A /* ParameterEncoder.swift */,
+				E7EBD79067323749A0E73C0C8A1BCE2E /* ParameterEncoding.swift */,
+				3752D353521D1F23BE39149A9AD8A6CA /* Protector.swift */,
+				09F7D5B2BC6A40B2C660C5D965868680 /* Request.swift */,
+				E41659B2DD023D83BF9ABE1A136AD765 /* RequestAdapter.swift */,
+				A2CF3623CD0B51A7641F333C100DB779 /* RequestRetrier.swift */,
+				C663588539AD1A34DD26CE042E0A9FD7 /* RequestTaskMap.swift */,
+				BDB3C46D202F2596646984BD868AE18C /* Response.swift */,
+				7CF3DEAC48A14AABCD8A796B0D25F0CC /* ResponseSerialization.swift */,
+				F896910C9B3562DC74443CFD6BADA282 /* Result.swift */,
+				36916F523A016DCDA2F16C5F434EABE9 /* ServerTrustEvaluation.swift */,
+				20DD8647F97C39C1AE307087D009DB35 /* Session.swift */,
+				67F6E48FFA67D624758A7C126C240EE9 /* SessionStateProvider.swift */,
+				9803AE8E754810DF03B6E60D4103339F /* URLConvertible+URLRequestConvertible.swift */,
+				37938183E969D3633E8D2DE9330CB88E /* URLSessionConfiguration+Alamofire.swift */,
+				DCC893E8683D0402723BA7EB90741E35 /* Validation.swift */,
+				ADF2D8792607FF8B9FD744FACCEBFBBF /* Support Files */,
+			);
+			path = Alamofire;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				24390EFD555DD124430DFF9724065945 /* Podfile */,
+				03C5C200A0787E300053CFA8F53CA094 /* Frameworks */,
+				351FC1C93DCAF9387D1FA3E2D593D2F4 /* Pods */,
+				19FFA8F9878E68550851BACA2EB92EAF /* Products */,
+				D641B5851B957ADF5CCC1455D48F9D3B /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		847C4694EA1EFF6E09E2B256FE7EFEA4 /* Products */ = {
+		D641B5851B957ADF5CCC1455D48F9D3B /* Targets Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				3438B31786AF61CD4FF9097C4DC329D8 /* Alamofire.framework */,
-				C6893653B2F3950E340C626E16870968 /* Pods_CraftStore.framework */,
-				131F1E50EBB2FFE11FDAAEC9E20B8D6F /* Toast_Swift.framework */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		CC7EB2BF58AE4DC05B3405136BCE8445 /* Targets Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				634CC5FE0CF58A2B12A5B49F820968D6 /* Pods-CraftStore */,
+				218A8D0104FA1E69BD38B27593891F2F /* Pods-CraftStore */,
 			);
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		D0A739A9EB7B615EAECFCCE7C408A3BC /* Support Files */ = {
+		F68AD5B5DDF41F2CE09CD4CC7044B14D /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				C4F510357BE166A27F08EFBDAE56E6CE /* Info.plist */,
-				0DDA14EB00CE6594A5DADB7EF999D9FA /* Toast-Swift.modulemap */,
-				632C479F1CE51AE908248BE5EF5BAFEB /* Toast-Swift.xcconfig */,
-				1342E5A5F04DA0E9A8C8D3C91056FED9 /* Toast-Swift-dummy.m */,
-				7DC19916B14A2F4C8724820441E239BE /* Toast-Swift-prefix.pch */,
-				B2251E850E0A0A42E7A48D2732629E35 /* Toast-Swift-umbrella.h */,
+				71AF056A68C3EEB3E2915B1FD9FAA393 /* Info.plist */,
+				3A577E6D038885E905AB230D0ED49BF5 /* Toast-Swift.modulemap */,
+				9F42C3D76DAA038C7B2A88108F6DA943 /* Toast-Swift.xcconfig */,
+				5B4DDB8A440F588C11E7FD3CE91BCAE8 /* Toast-Swift-dummy.m */,
+				3A98196A1B1DC35CB8544B65F8E83BDD /* Toast-Swift-prefix.pch */,
+				7C2B2880198F1597A382251B26B6175C /* Toast-Swift-umbrella.h */,
 			);
 			name = "Support Files";
 			path = "../Target Support Files/Toast-Swift";
 			sourceTree = "<group>";
 		};
-		E759A806DB30742F445E7F73AEC43D9F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				ECC300C77E2F2AE565EDC75EA38C5597 /* Alamofire */,
-				F4948D24B51043995E73E7F890C56301 /* Toast-Swift */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		ECC300C77E2F2AE565EDC75EA38C5597 /* Alamofire */ = {
-			isa = PBXGroup;
-			children = (
-				417171381E8875F6D71FC470B4655605 /* AFError.swift */,
-				59EDABD93A3EFA9E895930111D04F219 /* Alamofire.swift */,
-				35B8D836B60A754C9D70B304ABEE7A97 /* DispatchQueue+Alamofire.swift */,
-				62B03AB850B8D089564603BAF0B380C0 /* EventMonitor.swift */,
-				57B070CA63F65127D15365F816EB3BA8 /* HTTPHeaders.swift */,
-				91B86F38BD1ECBD31B7324235D3EF00F /* HTTPMethod.swift */,
-				ED3DD89CC9E7172D0438A9B3D9CC9F70 /* MultipartFormData.swift */,
-				4AD6C060B6E836618B30E711B1FD5220 /* MultipartUpload.swift */,
-				6A971AD75EE27D080F5ABAEEDF2D64F7 /* NetworkReachabilityManager.swift */,
-				419DDBC3DE5F5F5925DDF5C984A67534 /* Notifications.swift */,
-				0459C1B5E81EEAC765303BA4A214CAEF /* OperationQueue+Alamofire.swift */,
-				785EE751961671D5FDE5346DE1F024A5 /* ParameterEncoder.swift */,
-				44B03442AF86634C21FF201D9DA4F2C9 /* ParameterEncoding.swift */,
-				C0B248CF86CBC5BC16EBA31298A05C59 /* Protector.swift */,
-				299839B786960B249C5CDC915E3A36D9 /* Request.swift */,
-				7810B4A2B1833462EE905723E09753C3 /* RequestAdapter.swift */,
-				93EB101853DBBA7D9FFF90DEDED99869 /* RequestRetrier.swift */,
-				389CA75DC0CCFA96778B2B013F25E235 /* RequestTaskMap.swift */,
-				3D18F4188DA7E80BCEEAC2D646F576D4 /* Response.swift */,
-				E659601D128D80F952D53658B8C863BF /* ResponseSerialization.swift */,
-				9F6DDED9580A7E0C6C2C45DF4B9AD68B /* Result.swift */,
-				99E27BCBAFA7FAA0203DD351DC79CC82 /* ServerTrustEvaluation.swift */,
-				3E4C94F9BFACDF1438FDC59BFD7A3029 /* Session.swift */,
-				E5BE06382F113A07E118232592408572 /* SessionStateProvider.swift */,
-				E0FA493E2B54EA4A9F649917ADB14291 /* URLConvertible+URLRequestConvertible.swift */,
-				3D447684A13D0562CF38217D9C4EAF22 /* URLSessionConfiguration+Alamofire.swift */,
-				EDA4FCDD5720C57B5E66C88B2A6311FA /* Validation.swift */,
-				377A7B3C5FB18AB2C0612CCE2126A559 /* Support Files */,
-			);
-			name = Alamofire;
-			path = Alamofire;
-			sourceTree = "<group>";
-		};
-		F4948D24B51043995E73E7F890C56301 /* Toast-Swift */ = {
-			isa = PBXGroup;
-			children = (
-				BA8B3F500E5585A2277540CE26FA1D95 /* Toast.swift */,
-				D0A739A9EB7B615EAECFCCE7C408A3BC /* Support Files */,
-			);
-			name = "Toast-Swift";
-			path = "Toast-Swift";
-			sourceTree = "<group>";
-		};
-		F50E85800E889287FEC5A6920DBA9546 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				44B4C5EF04AF72A50CBFAFA7C8CB92B5 /* CFNetwork.framework */,
-				789FEE98D8DA8D167A6AC10F788F32A3 /* Foundation.framework */,
-				B29E773093D44B778DB74AC5663DA9EC /* QuartzCore.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		009E40953DCD4C0799DB27C4DF8F9E37 /* Headers */ = {
+		DFC968D891D721284840F820BF7239B4 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D7CFD7F95293857ED0EA4624A88573AD /* Alamofire-umbrella.h in Headers */,
+				AB0AF46FCF2B1537859355332CD16C11 /* Pods-CraftStore-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		404E56275F3EC0842A2993F7B0F8A4D8 /* Headers */ = {
+		F54EE48FD6E8CF02CB9A351E3092D267 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9F26A467EC1EDA140A701C34A6A7FAF8 /* Pods-CraftStore-umbrella.h in Headers */,
+				5D4E2CEF74E6A7B4619A5FBE4FEA7DA2 /* Toast-Swift-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B4F63EEACAE0D158E6223CDBF1C30199 /* Headers */ = {
+		FF94B154E824FE5F386E4B6B017E9743 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6CC3D8B5E3CC8E896F96E648FDF8BF8F /* Toast-Swift-umbrella.h in Headers */,
+				D9910DFF89656388069F374F63F6FBB3 /* Alamofire-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		31EFC746BF4C7ACD7234AC2E3D3754D2 /* Pods-CraftStore */ = {
+		391434E3C6F002572A7C64EEB87EF4D0 /* Pods-CraftStore */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BADDEA84AFD1614BFF890F581F0AC89A /* Build configuration list for PBXNativeTarget "Pods-CraftStore" */;
+			buildConfigurationList = 9AF39BE8B47AB40059F8609A632FF87A /* Build configuration list for PBXNativeTarget "Pods-CraftStore" */;
 			buildPhases = (
-				2D2B51CEE1E971D062ABB4D3D07E7120 /* Sources */,
-				1C1DFE24BD4131ACF2A7457CD1C5A8F0 /* Frameworks */,
-				404E56275F3EC0842A2993F7B0F8A4D8 /* Headers */,
+				DFC968D891D721284840F820BF7239B4 /* Headers */,
+				B9F61DA1BE9EE137D9FC78C106D34BEE /* Sources */,
+				6DB25ABAA30E997530C121BEB6D4EB65 /* Frameworks */,
+				F685131988BD82DFBCE8D808D243FEE5 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				71566C45E837B88EFDB5A0C3DFE9E861 /* PBXTargetDependency */,
-				752029066A228477B48A376CD55B217E /* PBXTargetDependency */,
+				4A0622C6CED2B0E9BA5D910A89F1F838 /* PBXTargetDependency */,
+				2163FD8F89099FC6684625E5E785A7FB /* PBXTargetDependency */,
 			);
 			name = "Pods-CraftStore";
 			productName = "Pods-CraftStore";
-			productReference = C6893653B2F3950E340C626E16870968 /* Pods_CraftStore.framework */;
+			productReference = 98BDAFAD931A32410F578F8D14ABA776 /* Pods_CraftStore.framework */;
 			productType = "com.apple.product-type.framework";
 		};
-		4294119E84179D6C243D86B0A9AA0D97 /* Toast-Swift */ = {
+		C541ED81CF55E59A5A34652E6CAF7C0C /* Alamofire */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F1DC0242F22794ABFAF40B361EAE0037 /* Build configuration list for PBXNativeTarget "Toast-Swift" */;
+			buildConfigurationList = 983D7A086A5857CB9AFD0A2485CCAFE9 /* Build configuration list for PBXNativeTarget "Alamofire" */;
 			buildPhases = (
-				FBC2C9C0350A3531BAE4DA72E3FFAA9D /* Sources */,
-				B238AF401326E8DDA154744ACEECA57E /* Frameworks */,
-				B4F63EEACAE0D158E6223CDBF1C30199 /* Headers */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "Toast-Swift";
-			productName = "Toast-Swift";
-			productReference = 131F1E50EBB2FFE11FDAAEC9E20B8D6F /* Toast_Swift.framework */;
-			productType = "com.apple.product-type.framework";
-		};
-		D114E0DD9FAF4C2E30A6306268FD1F67 /* Alamofire */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = C372924BFCF98A73855545C99DF1E657 /* Build configuration list for PBXNativeTarget "Alamofire" */;
-			buildPhases = (
-				F9D19E57E3282FF08BD72F3FDC91B339 /* Sources */,
-				F386A941986379D4FA26287E3EF70F3D /* Frameworks */,
-				009E40953DCD4C0799DB27C4DF8F9E37 /* Headers */,
+				FF94B154E824FE5F386E4B6B017E9743 /* Headers */,
+				F09957051C74A07DB034861E84C14D34 /* Sources */,
+				B8F9E480939CE67718D1C19A890122F2 /* Frameworks */,
+				9DF223103542DCE7F8AEB23CAAF357FA /* Resources */,
 			);
 			buildRules = (
 			);
@@ -383,310 +366,336 @@
 			);
 			name = Alamofire;
 			productName = Alamofire;
-			productReference = 3438B31786AF61CD4FF9097C4DC329D8 /* Alamofire.framework */;
+			productReference = 2C6F39F4453F95F9403118F11646DED2 /* Alamofire.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		DD8B96941C8E3954A18BCB29AC2A9FC4 /* Toast-Swift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0B5B3725C199C0C224D7DC6988E4C6B /* Build configuration list for PBXNativeTarget "Toast-Swift" */;
+			buildPhases = (
+				F54EE48FD6E8CF02CB9A351E3092D267 /* Headers */,
+				065E1B3797099AD55C08239B7B91B05D /* Sources */,
+				85EF57E18617AFEFC6CDB07A71C5701C /* Frameworks */,
+				87E62F9F5C043D9670DEFDF16C991E2F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Toast-Swift";
+			productName = "Toast-Swift";
+			productReference = 43ADDF984376324B3337E485EC45DB16 /* Toast_Swift.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		D41D8CD98F00B204E9800998ECF8427E /* Project object */ = {
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 0730;
-				LastUpgradeCheck = 0700;
+				LastSwiftUpdateCheck = 0930;
+				LastUpgradeCheck = 0930;
 			};
-			buildConfigurationList = 2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */;
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 			);
-			mainGroup = 7DB346D0F39D3F0E887471402A8071AB;
-			productRefGroup = 847C4694EA1EFF6E09E2B256FE7EFEA4 /* Products */;
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 19FFA8F9878E68550851BACA2EB92EAF /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D114E0DD9FAF4C2E30A6306268FD1F67 /* Alamofire */,
-				31EFC746BF4C7ACD7234AC2E3D3754D2 /* Pods-CraftStore */,
-				4294119E84179D6C243D86B0A9AA0D97 /* Toast-Swift */,
+				C541ED81CF55E59A5A34652E6CAF7C0C /* Alamofire */,
+				391434E3C6F002572A7C64EEB87EF4D0 /* Pods-CraftStore */,
+				DD8B96941C8E3954A18BCB29AC2A9FC4 /* Toast-Swift */,
 			);
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		87E62F9F5C043D9670DEFDF16C991E2F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9DF223103542DCE7F8AEB23CAAF357FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F685131988BD82DFBCE8D808D243FEE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
-		2D2B51CEE1E971D062ABB4D3D07E7120 /* Sources */ = {
+		065E1B3797099AD55C08239B7B91B05D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				351BC4D515C9762B7F11809C878A6994 /* Pods-CraftStore-dummy.m in Sources */,
+				08BB3774FCFBC500EE810375D2698A72 /* Toast-Swift-dummy.m in Sources */,
+				990CADC1AC0B84F0676AE8F39088568C /* Toast.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F9D19E57E3282FF08BD72F3FDC91B339 /* Sources */ = {
+		B9F61DA1BE9EE137D9FC78C106D34BEE /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1CEB4B9576E128A08CBDC0FF2F2BFF16 /* AFError.swift in Sources */,
-				D686D3B34D77085248333133F2C689A8 /* Alamofire-dummy.m in Sources */,
-				BDEBD2CAED6F09F5D698940A05F5BA4D /* Alamofire.swift in Sources */,
-				F87C8BEDAC8E6241EA2A50D693120D40 /* DispatchQueue+Alamofire.swift in Sources */,
-				D54B134B273849579F0BBAC6AA82E623 /* EventMonitor.swift in Sources */,
-				27963FB04CE2FC16943DAD1BAC2308E3 /* HTTPHeaders.swift in Sources */,
-				CC7E18B39BCB654907114A8E89C9A6D6 /* HTTPMethod.swift in Sources */,
-				2D175C7FC4573B5A233059D50A8CC832 /* MultipartFormData.swift in Sources */,
-				03FC4A2F89ED315E272D017AB6BC1295 /* MultipartUpload.swift in Sources */,
-				C52C99008B051B8AC4B417859B0F7C35 /* NetworkReachabilityManager.swift in Sources */,
-				66F668DB539B370C1EE3C5ED683B7007 /* Notifications.swift in Sources */,
-				6C04321950B4319D173C6D0BEDD82DD1 /* OperationQueue+Alamofire.swift in Sources */,
-				1ED88D6376FE180B204286D0EE77AF83 /* ParameterEncoder.swift in Sources */,
-				24903B8E4925AE7FAB3C9992121661BC /* ParameterEncoding.swift in Sources */,
-				5E906A431B11C9AF47928B1B7F6F7B3B /* Protector.swift in Sources */,
-				5B9AE586E201EBD6E622E45837FC95AB /* Request.swift in Sources */,
-				1FF43122AA3F36310AC5B00775DB90D3 /* RequestAdapter.swift in Sources */,
-				F168C957287E4B72AF35413363644EF3 /* RequestRetrier.swift in Sources */,
-				98A2FDAC6DF550FC90D7494ABCEF9A91 /* RequestTaskMap.swift in Sources */,
-				0284401AD2BEE1FFA91BD2BC4E78D375 /* Response.swift in Sources */,
-				2F55D6B84C8A7AB2225F4D1274AE89F1 /* ResponseSerialization.swift in Sources */,
-				469013458A705F77539DEE373173B75B /* Result.swift in Sources */,
-				F76D583E10917C15064DA6317E8AFE55 /* ServerTrustEvaluation.swift in Sources */,
-				D8D4AEC4AA3AFA6CB9700486515AB17C /* Session.swift in Sources */,
-				12C01A8967E7D3C125DD7F2A3EE577AB /* SessionStateProvider.swift in Sources */,
-				F797F3BAB0E9CC386F9CAFF72CE472F8 /* URLConvertible+URLRequestConvertible.swift in Sources */,
-				A5AF953B7F4A8AE6C0E3B343A794D2E7 /* URLSessionConfiguration+Alamofire.swift in Sources */,
-				DFAE1412B5D887B5869FF874D600B1FF /* Validation.swift in Sources */,
+				AF7CB218848F9D1DF834963CD5BA2035 /* Pods-CraftStore-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FBC2C9C0350A3531BAE4DA72E3FFAA9D /* Sources */ = {
+		F09957051C74A07DB034861E84C14D34 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1DA655EBD6A6EF162E1500984B528552 /* Toast-Swift-dummy.m in Sources */,
-				942A96B8918C0173801ACB67FD10C95D /* Toast.swift in Sources */,
+				0FE521A88F3560D52E0DF68F426DE722 /* AFError.swift in Sources */,
+				CCD5B4B265F338786C0AA0E426CD6FD8 /* Alamofire-dummy.m in Sources */,
+				F54CFF790E0BE4988846A707CE94CEAA /* Alamofire.swift in Sources */,
+				CF4EAA08630E35F126FCEAFC1CEDEDA7 /* DispatchQueue+Alamofire.swift in Sources */,
+				EBCE2D485167E55B71FAEDCE6BAD66A9 /* EventMonitor.swift in Sources */,
+				079F5235E63FAF4F4598AB5441685E8F /* HTTPHeaders.swift in Sources */,
+				CA95705FB50DD1337E241F864B4500C8 /* HTTPMethod.swift in Sources */,
+				58961C9D696DFC48CDECE3722F8E2513 /* MultipartFormData.swift in Sources */,
+				8EB01D1115A32190D8654254E6155AF8 /* MultipartUpload.swift in Sources */,
+				78D9CBF5BEF0789AB2EA85C66B8E0F23 /* NetworkReachabilityManager.swift in Sources */,
+				8A23873705966FC7DB2FC8AF9F788A67 /* Notifications.swift in Sources */,
+				8C7218FF276A3FE012E360B0A1150D3C /* OperationQueue+Alamofire.swift in Sources */,
+				CA2962FFD710185D5590EFD62ECAF474 /* ParameterEncoder.swift in Sources */,
+				552C045D284B9FDA565E615462E6734E /* ParameterEncoding.swift in Sources */,
+				BBC2F1773ED9282D155C0F1811E47408 /* Protector.swift in Sources */,
+				37651F44EEA80D79EB04710829EF298C /* Request.swift in Sources */,
+				8FEE537EEB77F291C865AD3E990ACBE7 /* RequestAdapter.swift in Sources */,
+				8DE9F6A41E7BDED0A5E6EC7F6D300558 /* RequestRetrier.swift in Sources */,
+				772E0B458482862751D67FBA00C8C848 /* RequestTaskMap.swift in Sources */,
+				7D3F53DA48356B5E6F1029F09FAECA7D /* Response.swift in Sources */,
+				6CC54E3770FCC1E0A43D5649BEB2FF43 /* ResponseSerialization.swift in Sources */,
+				9B7C421402F42B2ED090296512D1920C /* Result.swift in Sources */,
+				DABD82E3A48C8E0B346ABA43E2D3792E /* ServerTrustEvaluation.swift in Sources */,
+				7B4D51A0EE69ACB8CB238BA945FB351C /* Session.swift in Sources */,
+				F05DDBCFE01DA80DE5C1C8074B6C1C49 /* SessionStateProvider.swift in Sources */,
+				FB1F2CCAA85F68276DEC5796999F7648 /* URLConvertible+URLRequestConvertible.swift in Sources */,
+				D53B39320DFDD10B87B60F06367BDB0D /* URLSessionConfiguration+Alamofire.swift in Sources */,
+				A87B00D8F4C8DA12CCC904A389F2AE3C /* Validation.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		71566C45E837B88EFDB5A0C3DFE9E861 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = Alamofire;
-			target = D114E0DD9FAF4C2E30A6306268FD1F67 /* Alamofire */;
-			targetProxy = EAF1933A39D37B5C67C0BD0568082FAA /* PBXContainerItemProxy */;
-		};
-		752029066A228477B48A376CD55B217E /* PBXTargetDependency */ = {
+		2163FD8F89099FC6684625E5E785A7FB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Toast-Swift";
-			target = 4294119E84179D6C243D86B0A9AA0D97 /* Toast-Swift */;
-			targetProxy = 52AD31E404038622E8A437C6FC8E95AE /* PBXContainerItemProxy */;
+			target = DD8B96941C8E3954A18BCB29AC2A9FC4 /* Toast-Swift */;
+			targetProxy = 5C33EECDCB30F76469007D8C028B8EED /* PBXContainerItemProxy */;
+		};
+		4A0622C6CED2B0E9BA5D910A89F1F838 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Alamofire;
+			target = C541ED81CF55E59A5A34652E6CAF7C0C /* Alamofire */;
+			targetProxy = 0CE9B887BBE0A799E2EE509A903422C0 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		06E99A9B5624818AC87C497F74192796 /* Release */ = {
+		4B99F34A2E3772B6D6C715F3F3CEC77A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 632C479F1CE51AE908248BE5EF5BAFEB /* Toast-Swift.xcconfig */;
+			baseConfigurationReference = 29BCED9B82BB1061A70B03609097B151 /* Pods-CraftStore.debug.xcconfig */;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
 				CURRENT_PROJECT_VERSION = 1;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREFIX_HEADER = "Target Support Files/Toast-Swift/Toast-Swift-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/Toast-Swift/Info.plist";
+				INFOPLIST_FILE = "Target Support Files/Pods-CraftStore/Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/Toast-Swift/Toast-Swift.modulemap";
-				MTL_ENABLE_DEBUG_INFO = NO;
-				PRODUCT_NAME = Toast_Swift;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-CraftStore/Pods-CraftStore.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = Pods_CraftStore;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		6C0951ACA9E8315760287DDF76FCC056 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C6080ED8BD4D5B5F535BDFDC196EFD4A /* Pods-CraftStore.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-CraftStore/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-CraftStore/Pods-CraftStore.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = Pods_CraftStore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Release;
 		};
-		12914D756594D15C6F2CA12FE5F89F1B /* Debug */ = {
+		7D870962A8BBF9FCC636C78D972845D8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
 				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGNING_REQUIRED = NO;
 				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"POD_CONFIGURATION_DEBUG=1",
 					"DEBUG=1",
 					"$(inherited)",
 				);
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = NO_SIGNING/;
 				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 4.2;
 				SYMROOT = "${SRCROOT}/../build";
 			};
 			name = Debug;
 		};
-		36BFB1CBC76C17EE71B13BC042EA0953 /* Release */ = {
+		87DFF9D71BA356F4B3A0A638DB5115A6 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 14BA3C0017DBBE3831528CF5E855DCEC /* Alamofire.xcconfig */;
+			baseConfigurationReference = 9F42C3D76DAA038C7B2A88108F6DA943 /* Toast-Swift.xcconfig */;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
 				CURRENT_PROJECT_VERSION = 1;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/Alamofire/Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
-				MTL_ENABLE_DEBUG_INFO = NO;
-				PRODUCT_NAME = Alamofire;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 4.2;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		4840AFEC10B269D9ECF66BADDB507A10 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 14BA3C0017DBBE3831528CF5E855DCEC /* Alamofire.xcconfig */;
-			buildSettings = {
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/Alamofire/Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
-				MTL_ENABLE_DEBUG_INFO = YES;
-				PRODUCT_NAME = Alamofire;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 4.2;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		669FC66746BCB893A52DD9EB83D6F208 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = C88B28DEFE71D23E0F6FF133EEFC1D82 /* Pods-CraftStore.release.xcconfig */;
-			buildSettings = {
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
-				INFOPLIST_FILE = "Target Support Files/Pods-CraftStore/Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-CraftStore/Pods-CraftStore.modulemap";
-				MTL_ENABLE_DEBUG_INFO = NO;
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = Pods_CraftStore;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		9B2F2ADBD9B5221D8BC346090831B452 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 632C479F1CE51AE908248BE5EF5BAFEB /* Toast-Swift.xcconfig */;
-			buildSettings = {
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_PREFIX_HEADER = "Target Support Files/Toast-Swift/Toast-Swift-prefix.pch";
 				INFOPLIST_FILE = "Target Support Files/Toast-Swift/Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MODULEMAP_FILE = "Target Support Files/Toast-Swift/Toast-Swift.modulemap";
-				MTL_ENABLE_DEBUG_INFO = YES;
 				PRODUCT_NAME = Toast_Swift;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8E4289F84466C381804CF4E4E929E105 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F42C3D76DAA038C7B2A88108F6DA943 /* Toast-Swift.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Toast-Swift/Toast-Swift-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Toast-Swift/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/Toast-Swift/Toast-Swift.modulemap";
+				PRODUCT_NAME = Toast_Swift;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
@@ -694,122 +703,168 @@
 			};
 			name = Debug;
 		};
-		DC2E0F215B00CDC57122349366D752D9 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = ABAAF6A29130DE1127C7DA1E36EE075D /* Pods-CraftStore.debug.xcconfig */;
-			buildSettings = {
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
-				INFOPLIST_FILE = "Target Support Files/Pods-CraftStore/Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-CraftStore/Pods-CraftStore.modulemap";
-				MTL_ENABLE_DEBUG_INFO = YES;
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = Pods_CraftStore;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		E72E7977875C2D251FC62736BBDDC389 /* Release */ = {
+		AF5F672A16605FA706114F51C8E21803 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
 				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGNING_REQUIRED = NO;
-				COPY_PHASE_STRIP = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"POD_CONFIGURATION_RELEASE=1",
 					"$(inherited)",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = NO_SIGNING/;
 				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 4.2;
 				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		B753F40B1418D3DBA9C3727BB2709EAC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 06E60B8DF5ACB0174DA8858D0BB65B5F /* Alamofire.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Alamofire/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CB02C5270B727612AD68B6945522D3E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 06E60B8DF5ACB0174DA8858D0BB65B5F /* Alamofire.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Alamofire/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */ = {
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				12914D756594D15C6F2CA12FE5F89F1B /* Debug */,
-				E72E7977875C2D251FC62736BBDDC389 /* Release */,
+				7D870962A8BBF9FCC636C78D972845D8 /* Debug */,
+				AF5F672A16605FA706114F51C8E21803 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BADDEA84AFD1614BFF890F581F0AC89A /* Build configuration list for PBXNativeTarget "Pods-CraftStore" */ = {
+		983D7A086A5857CB9AFD0A2485CCAFE9 /* Build configuration list for PBXNativeTarget "Alamofire" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				DC2E0F215B00CDC57122349366D752D9 /* Debug */,
-				669FC66746BCB893A52DD9EB83D6F208 /* Release */,
+				B753F40B1418D3DBA9C3727BB2709EAC /* Debug */,
+				CB02C5270B727612AD68B6945522D3E7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C372924BFCF98A73855545C99DF1E657 /* Build configuration list for PBXNativeTarget "Alamofire" */ = {
+		9AF39BE8B47AB40059F8609A632FF87A /* Build configuration list for PBXNativeTarget "Pods-CraftStore" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				4840AFEC10B269D9ECF66BADDB507A10 /* Debug */,
-				36BFB1CBC76C17EE71B13BC042EA0953 /* Release */,
+				4B99F34A2E3772B6D6C715F3F3CEC77A /* Debug */,
+				6C0951ACA9E8315760287DDF76FCC056 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F1DC0242F22794ABFAF40B361EAE0037 /* Build configuration list for PBXNativeTarget "Toast-Swift" */ = {
+		D0B5B3725C199C0C224D7DC6988E4C6B /* Build configuration list for PBXNativeTarget "Toast-Swift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9B2F2ADBD9B5221D8BC346090831B452 /* Debug */,
-				06E99A9B5624818AC87C497F74192796 /* Release */,
+				8E4289F84466C381804CF4E4E929E105 /* Debug */,
+				87DFF9D71BA356F4B3A0A638DB5115A6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 }

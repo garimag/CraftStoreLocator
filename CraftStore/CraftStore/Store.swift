@@ -88,22 +88,22 @@ class Store: NSObject, MKAnnotation {
     
     class func fromJSON(_ array: [[String: Any]]) -> Store? {
         // 1
-        let title = array.flatMap { $0["name"] as? String }
+        let title = array.compactMap { $0["name"] as? String }
 //        if let titleOrNil = json[0] {
 //            title = titleOrNil
 //        } else {
 //            title = ""
 //        }
-        let address = array.flatMap { $0["address"] as? String }
-        let zip = array.flatMap { $0["zip"] as? String }
-        let city = array.flatMap { $0["city"] as? String }
-        let state = array.flatMap { $0["state"] as? String }
-        let phone = array.flatMap { $0["phone"] as? String }
-        let storehour = array.flatMap { $0["hours"] as? String }
-        let type = array.flatMap { $0["storeType"] as? String }
-        let latitude = array.flatMap { $0["lat"] as? Double }
-        let longitude = array.flatMap { $0["long"] as? Double }
-        let shoppingCenter = array.flatMap { $0["shoppingCenter"] as? String }
+        let address = array.compactMap { $0["address"] as? String }
+        let zip = array.compactMap { $0["zip"] as? String }
+        let city = array.compactMap { $0["city"] as? String }
+        let state = array.compactMap { $0["state"] as? String }
+        let phone = array.compactMap { $0["phone"] as? String }
+        let storehour = array.compactMap { $0["hours"] as? String }
+        let type = array.compactMap { $0["storeType"] as? String }
+        let latitude = array.compactMap { $0["lat"] as? Double }
+        let longitude = array.compactMap { $0["long"] as? Double }
+        let shoppingCenter = array.compactMap { $0["shoppingCenter"] as? String }
         
         return Store(title: title[0], address: address[0], zip: zip[0], city: city[0], state: state[0], phone: phone[0], storehour: storehour[0], type: type[0], latitude: latitude[0], longitude: longitude[0], shoppingCenter: shoppingCenter[0])
     }
