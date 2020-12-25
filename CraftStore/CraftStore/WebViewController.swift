@@ -7,17 +7,18 @@
 //
 
 import UIKit
+import WebKit
 
 class WebViewController: UIViewController {
-
-    @IBOutlet var webView: UIWebView!
+    @IBOutlet var webViewWK: WKWebView!
+    
     var passedValue = String()
     var moreItemName = String()
     var url = NSURL()
     override func viewDidLoad() {
         super.viewDidLoad()
-        webView.center.x = view.center.x
-        webView.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
+        webViewWK.center.x = view.center.x
+        webViewWK.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
         
         let about = JSONFetcher().about
         let privacy = JSONFetcher().privacy
@@ -42,7 +43,7 @@ class WebViewController: UIViewController {
         }
         navigationItem.title = moreItemName
         let requestObj = NSURLRequest(url: url as URL);
-        webView.loadRequest(requestObj as URLRequest)
+        webViewWK.load(requestObj as URLRequest)
     }
 
     override func didReceiveMemoryWarning() {
