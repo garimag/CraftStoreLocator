@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "0930"
+   LastUpgradeVersion = "1240"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "391434E3C6F002572A7C64EEB87EF4D0"
+               BlueprintIdentifier = "7DAEAAA07D2668C3605895A785CFB3CF"
                BuildableName = "Pods_CraftStore.framework"
                BlueprintName = "Pods-CraftStore"
                ReferencedContainer = "container:Pods.xcodeproj">
