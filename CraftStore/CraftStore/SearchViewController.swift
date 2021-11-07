@@ -495,7 +495,8 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         centerMapOnLocationUponTapOfCurrentLocation(center)
         JSONDataFetcherByMiles(lat: currentLocation.coordinate.latitude, long: currentLocation.coordinate.longitude)
         //fetchAndShowWithinArea(source: "currentlocation")
-        reverseGeocode(location: currentLocation)
+        mainSearchBar1.text = "Current Location"
+        // reverseGeocode(location: currentLocation)
     }
     
     @objc func leftBarButtonItemClicked() {
