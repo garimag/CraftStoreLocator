@@ -111,7 +111,7 @@
                                 </connections>
                             </button>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ucZ-Zf-2eR">
-                                <rect key="frame" x="0.0" y="74" width="320" height="0.0"/>
+                                <rect key="frame" x="0.0" y="44" width="320" height="0.0"/>
                                 <color key="backgroundColor" red="0.89411764705882346" green="0.95686274509803915" blue="0.9882352941176471" alpha="1" colorSpace="calibratedRGB"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <color key="textColor" red="0.113454363" green="0.3921568627" blue="0.0051410862829999997" alpha="1" colorSpace="calibratedRGB"/>
@@ -120,7 +120,7 @@
                         </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                         <constraints>
-                            <constraint firstItem="ucZ-Zf-2eR" firstAttribute="top" secondItem="JSh-05-Ifg" secondAttribute="top" constant="74" id="5gk-A6-bzP"/>
+                            <constraint firstItem="ucZ-Zf-2eR" firstAttribute="top" secondItem="JaB-5f-vUv" secondAttribute="bottom" id="3Em-tp-dJZ"/>
                             <constraint firstItem="Dgt-K8-852" firstAttribute="top" secondItem="EYs-Yr-1kg" secondAttribute="bottom" constant="45" id="Gh9-ol-e0w"/>
                             <constraint firstItem="ucZ-Zf-2eR" firstAttribute="width" secondItem="JSh-05-Ifg" secondAttribute="width" id="H5a-Xr-k8c"/>
                             <constraint firstAttribute="trailing" secondItem="EYs-Yr-1kg" secondAttribute="trailing" constant="12" id="Huk-nM-BSV"/>
