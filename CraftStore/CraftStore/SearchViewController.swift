@@ -111,7 +111,8 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         
         JSONDataFetcherWithinArea(topRightCoordinate: topRightCoordinate, bottomLeftCoordinate: bottomLeftCoordinate, source: source)
         
-        reverseGeocode(location: currentLocation)
+        mainSearchBar1.text = "Current Location"
+        //reverseGeocode(location: currentLocation)
         
         let displayWidth: CGFloat = self.view.frame.width
         let displayHeight: CGFloat = self.view.frame.height * 0.33
@@ -212,8 +213,8 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
             }
             
             if (placemarks?.count)! > 0 {
-                let pm = placemarks?[0] as CLPlacemark!
-                self.mainSearchBar1.text = pm?.postalCode
+                let pm = placemarks?[0] as CLPlacemark????
+                //self.mainSearchBar1.text = pm?.postalCode
             }
             else {
                 print("Problem with the data received from geocoder")
@@ -389,11 +390,11 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         AF.request(strSearchUrl, method: .post, parameters: json, encoding: JSONEncoding.default, headers: nil)
             .responseJSON{ response in
                 print("Alamo \(response.result)")
-                if let JSON = response.result.value {
+                if let JSON = response.value {
                     print("JSON \(JSON)")
                     // empty stores array before loading data of next search
                     self.stores.removeAll()
-                    if let array = response.result.value as? [[String: Any]] {
+                    if let array = response.value as? [[String: Any]] {
                         if array.count > 0 {
                             for index in 0...array.count-1 {
                                 if let store1 = Store.fromJSON([array[index]]) {
@@ -494,7 +495,8 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         centerMapOnLocationUponTapOfCurrentLocation(center)
         JSONDataFetcherByMiles(lat: currentLocation.coordinate.latitude, long: currentLocation.coordinate.longitude)
         //fetchAndShowWithinArea(source: "currentlocation")
-        reverseGeocode(location: currentLocation)
+        mainSearchBar1.text = "Current Location"
+        // reverseGeocode(location: currentLocation)
     }
     
     @objc func leftBarButtonItemClicked() {

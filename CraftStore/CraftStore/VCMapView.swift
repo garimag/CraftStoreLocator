@@ -194,7 +194,7 @@ extension SearchViewController: MKMapViewDelegate, UIGestureRecognizerDelegate {
                     myString = "\(myString)\(shoppingCenterInList ?? "Shopping Center: N/A") \n"
                 }
                 
-                myString = "\(myString)\(addressInList ?? "Address: N/A"),\n\(fullAddressInList) \n\(phoneInList ) \n\(hoursInList)"
+                myString = "\(myString)\(addressInList ),\n\(fullAddressInList) \n\(phoneInList ) \n\(hoursInList)"
                 
                 let myAttrString = NSAttributedString(string: myString)
                 
