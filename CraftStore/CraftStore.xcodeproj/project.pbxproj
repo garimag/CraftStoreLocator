@@ -3,11 +3,10 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 52;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		667D1204A11CA506C8CD75F3 /* Pods_CraftStore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 47368875D91D4CF3B9D555BA /* Pods_CraftStore.framework */; };
 		CA0E99031E7E35730082CB6E /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0E99021E7E35730082CB6E /* DataStore.swift */; };
 		CA0E99051E7EF9500082CB6E /* RecentSearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0E99041E7EF9500082CB6E /* RecentSearchViewController.swift */; };
 		CA0E99351E86413C0082CB6E /* ScreenSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0E99341E86413C0082CB6E /* ScreenSize.swift */; };
@@ -15,6 +14,8 @@
 		CA235FAB1E556B5000091313 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA235FAA1E556B5000091313 /* SearchViewController.swift */; };
 		CA235FAD1E55711200091313 /* ListMyStoreViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA235FAC1E55711200091313 /* ListMyStoreViewController.swift */; };
 		CA2DA9BD1EA2EC1C0098A273 /* CustomListViewTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA2DA9BC1EA2EC1C0098A273 /* CustomListViewTableCell.swift */; };
+		CA48E44F295B846C009A6BC6 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = CA48E44E295B846C009A6BC6 /* Alamofire */; };
+		CA48E452295B847C009A6BC6 /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = CA48E451295B847C009A6BC6 /* Toast */; };
 		CA50E62B1EA32B190083CF54 /* TableViewHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA50E62A1EA32B190083CF54 /* TableViewHelper.swift */; };
 		CA62F7DB1E622F700085E46F /* MoreViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA62F7DA1E622F700085E46F /* MoreViewController.swift */; };
 		CA62F7E71E68829D0085E46F /* AckViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA62F7E61E68829D0085E46F /* AckViewController.swift */; };
@@ -45,9 +46,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		01CB5C437C828DA54EB1CB1A /* Pods-CraftStore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CraftStore.release.xcconfig"; path = "Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.release.xcconfig"; sourceTree = "<group>"; };
-		343939265C9026B42F6F1F9A /* Pods-CraftStore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CraftStore.debug.xcconfig"; path = "Pods/Target Support Files/Pods-CraftStore/Pods-CraftStore.debug.xcconfig"; sourceTree = "<group>"; };
-		47368875D91D4CF3B9D555BA /* Pods_CraftStore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CraftStore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA03C5AF21D1F62A001F7315 /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA0E99021E7E35730082CB6E /* DataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
 		CA0E99041E7EF9500082CB6E /* RecentSearchViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RecentSearchViewController.swift; sourceTree = "<group>"; };
@@ -84,8 +82,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA48E452295B847C009A6BC6 /* Toast in Frameworks */,
 				CABDD4A01E469921007FB1F4 /* MapKit.framework in Frameworks */,
-				667D1204A11CA506C8CD75F3 /* Pods_CraftStore.framework in Frameworks */,
+				CA48E44F295B846C009A6BC6 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -99,15 +98,6 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		86AA161996A6FD67D6A4010F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				343939265C9026B42F6F1F9A /* Pods-CraftStore.debug.xcconfig */,
-				01CB5C437C828DA54EB1CB1A /* Pods-CraftStore.release.xcconfig */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
 		CABDD4721E469651007FB1F4 = {
 			isa = PBXGroup;
 			children = (
@@ -116,7 +106,6 @@
 				CABDD4921E469651007FB1F4 /* CraftStoreTests */,
 				CABDD47C1E469651007FB1F4 /* Products */,
 				CABDD49E1E469921007FB1F4 /* Frameworks */,
-				86AA161996A6FD67D6A4010F /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -172,7 +161,6 @@
 			children = (
 				CA03C5AF21D1F62A001F7315 /* Alamofire.framework */,
 				CABDD49F1E469921007FB1F4 /* MapKit.framework */,
-				47368875D91D4CF3B9D555BA /* Pods_CraftStore.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -184,17 +172,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = CABDD4981E469651007FB1F4 /* Build configuration list for PBXNativeTarget "CraftStore" */;
 			buildPhases = (
-				66B0D97CF502CF201F3F7A18 /* [CP] Check Pods Manifest.lock */,
 				CABDD4771E469651007FB1F4 /* Sources */,
 				CABDD4781E469651007FB1F4 /* Frameworks */,
 				CABDD4791E469651007FB1F4 /* Resources */,
-				F880CB333B6D8B6078C5A57E /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = CraftStore;
+			packageProductDependencies = (
+				CA48E44E295B846C009A6BC6 /* Alamofire */,
+				CA48E451295B847C009A6BC6 /* Toast */,
+			);
 			productName = CraftStore;
 			productReference = CABDD47B1E469651007FB1F4 /* CraftStore.app */;
 			productType = "com.apple.product-type.application";
@@ -254,6 +244,10 @@
 				Base,
 			);
 			mainGroup = CABDD4721E469651007FB1F4;
+			packageReferences = (
+				CA48E44D295B846C009A6BC6 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				CA48E450295B847C009A6BC6 /* XCRemoteSwiftPackageReference "Toast-Swift" */,
+			);
 			productRefGroup = CABDD47C1E469651007FB1F4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -286,47 +280,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		66B0D97CF502CF201F3F7A18 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-CraftStore-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F880CB333B6D8B6078C5A57E /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-CraftStore/Pods-CraftStore-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
-				"${BUILT_PRODUCTS_DIR}/Toast-Swift/Toast_Swift.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Toast_Swift.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-CraftStore/Pods-CraftStore-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		CABDD4771E469651007FB1F4 /* Sources */ = {
@@ -477,7 +430,8 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 			};
@@ -485,7 +439,6 @@
 		};
 		CABDD4991E469651007FB1F4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 343939265C9026B42F6F1F9A /* Pods-CraftStore.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
@@ -496,7 +449,10 @@
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.narmade.craftstore;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -508,7 +464,6 @@
 		};
 		CABDD49A1E469651007FB1F4 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 01CB5C437C828DA54EB1CB1A /* Pods-CraftStore.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
@@ -519,7 +474,10 @@
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.narmade.craftstore;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -535,7 +493,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				INFOPLIST_FILE = CraftStoreTests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.Garima.CraftStoreTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.2;
@@ -549,7 +511,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				INFOPLIST_FILE = CraftStoreTests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.Garima.CraftStoreTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.2;
@@ -588,6 +554,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CA48E44D295B846C009A6BC6 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+		CA48E450295B847C009A6BC6 /* XCRemoteSwiftPackageReference "Toast-Swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/scalessec/Toast-Swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CA48E44E295B846C009A6BC6 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA48E44D295B846C009A6BC6 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		CA48E451295B847C009A6BC6 /* Toast */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA48E450295B847C009A6BC6 /* XCRemoteSwiftPackageReference "Toast-Swift" */;
+			productName = Toast;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CABDD4731E469651007FB1F4 /* Project object */;
 }

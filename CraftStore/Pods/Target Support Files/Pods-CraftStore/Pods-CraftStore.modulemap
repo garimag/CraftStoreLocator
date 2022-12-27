@@ -1,6 +1,0 @@
-framework module Pods_CraftStore {
-  umbrella header "Pods-CraftStore-umbrella.h"
-
-  export *
-  module * { export * }
-}
