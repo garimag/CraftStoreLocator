@@ -11,7 +11,7 @@ import MapKit
 import CoreLocation
 import Alamofire
 import MessageUI
-import Toast_Swift
+//import Toast_Swift
 import Social
 
 class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationManagerDelegate, UITableViewDelegate, UITableViewDataSource, MFMailComposeViewControllerDelegate {
