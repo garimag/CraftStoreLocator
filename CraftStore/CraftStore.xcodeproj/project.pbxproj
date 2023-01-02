@@ -443,21 +443,23 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
 				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.4;
+				MARKETING_VERSION = 1.5;
 				PRODUCT_BUNDLE_IDENTIFIER = com.narmade.craftstore;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "cc7546ee-c6c5-41d6-b817-7435fb6eeb95";
 				PROVISIONING_PROFILE_SPECIFIER = "Dev profile";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Garima Prod Provisioning Profile";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
@@ -470,19 +472,21 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.4;
+				MARKETING_VERSION = 1.5;
 				PRODUCT_BUNDLE_IDENTIFIER = com.narmade.craftstore;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "a4f22b87-76a4-451c-9a99-59b36d8747cd";
 				PROVISIONING_PROFILE_SPECIFIER = "Garima Prod Provisioning Profile";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Garima Prod Provisioning Profile";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
