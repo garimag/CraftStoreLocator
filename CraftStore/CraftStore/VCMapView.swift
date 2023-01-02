@@ -58,6 +58,8 @@ extension SearchViewController: MKMapViewDelegate, UIGestureRecognizerDelegate {
                 storeNameToDisplayInDetails = "Jo-Ann"
             }
             
+            myTableView.reloadData()
+            
             myTableView.cellForRow(at: IndexPath.init(row: 0, section: 0))?.textLabel!.text = storeNameToDisplayInDetails
             myTableView.cellForRow(at: IndexPath.init(row: 1, section: 0))?.textLabel!.text = "\(storeAddressToDisplayInDetails), \(cityToDisplayInDetails), \(stateToDisplayInDetails), \(zipToDisplayInDetails)"
             myTableView.cellForRow(at: IndexPath.init(row: 2, section: 0))?.imageView?.image = #imageLiteral(resourceName: "Phone")
