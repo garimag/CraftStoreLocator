@@ -167,7 +167,7 @@ extension SearchViewController: MKMapViewDelegate, UIGestureRecognizerDelegate {
                 let stateInList = stores[indexPath.item].state
                 let zipInList = stores[indexPath.item].zip
                 var nameInList = stores[indexPath.item].title
-                var shoppingCenterInList = stores[indexPath.item].subtitle
+                let shoppingCenterInList = stores[indexPath.item].subtitle
                 var hoursInList = stores[indexPath.item].storehour
                 var phoneInList = stores[indexPath.item].phone
                 //let latList = stores[indexPath.item].latitude

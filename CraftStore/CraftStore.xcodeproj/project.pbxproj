@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 52;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -17,11 +17,15 @@
 		CA48E44F295B846C009A6BC6 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = CA48E44E295B846C009A6BC6 /* Alamofire */; };
 		CA48E452295B847C009A6BC6 /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = CA48E451295B847C009A6BC6 /* Toast */; };
 		CA50E62B1EA32B190083CF54 /* TableViewHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA50E62A1EA32B190083CF54 /* TableViewHelper.swift */; };
+		CA517B4E2E2CB4030036A50B /* SearchViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA517B4D2E2CB3FD0036A50B /* SearchViewControllerTests.swift */; };
+		CA5462492C16A34000CF0FFD /* DataExtractSwiftUIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5462482C16A34000CF0FFD /* DataExtractSwiftUIView.swift */; };
+		CA54624B2C17F03000CF0FFD /* ScanDocuments.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA54624A2C17F03000CF0FFD /* ScanDocuments.swift */; };
 		CA62F7DB1E622F700085E46F /* MoreViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA62F7DA1E622F700085E46F /* MoreViewController.swift */; };
 		CA62F7E71E68829D0085E46F /* AckViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA62F7E61E68829D0085E46F /* AckViewController.swift */; };
 		CA62F81F1E6D37B10085E46F /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA62F81E1E6D37B10085E46F /* Constants.swift */; };
 		CA6E09101E7AF09A006A9A81 /* LaunchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6E090F1E7AF09A006A9A81 /* LaunchViewController.swift */; };
 		CA6E09121E7AF86C006A9A81 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CA6E09111E7AF86C006A9A81 /* Images.xcassets */; };
+		CAAA011130C67F0000974EF9 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAAA011030C67F0000974EF9 /* SceneDelegate.swift */; };
 		CABDD47F1E469651007FB1F4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CABDD47E1E469651007FB1F4 /* AppDelegate.swift */; };
 		CABDD4841E469651007FB1F4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CABDD4821E469651007FB1F4 /* Main.storyboard */; };
 		CABDD4861E469651007FB1F4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CABDD4851E469651007FB1F4 /* Assets.xcassets */; };
@@ -55,11 +59,15 @@
 		CA235FAC1E55711200091313 /* ListMyStoreViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ListMyStoreViewController.swift; sourceTree = "<group>"; };
 		CA2DA9BC1EA2EC1C0098A273 /* CustomListViewTableCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomListViewTableCell.swift; sourceTree = "<group>"; };
 		CA50E62A1EA32B190083CF54 /* TableViewHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TableViewHelper.swift; sourceTree = "<group>"; };
+		CA517B4D2E2CB3FD0036A50B /* SearchViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewControllerTests.swift; sourceTree = "<group>"; };
+		CA5462482C16A34000CF0FFD /* DataExtractSwiftUIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtractSwiftUIView.swift; sourceTree = "<group>"; };
+		CA54624A2C17F03000CF0FFD /* ScanDocuments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanDocuments.swift; sourceTree = "<group>"; };
 		CA62F7DA1E622F700085E46F /* MoreViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MoreViewController.swift; sourceTree = "<group>"; };
 		CA62F7E61E68829D0085E46F /* AckViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AckViewController.swift; sourceTree = "<group>"; };
 		CA62F81E1E6D37B10085E46F /* Constants.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		CA6E090F1E7AF09A006A9A81 /* LaunchViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LaunchViewController.swift; sourceTree = "<group>"; };
 		CA6E09111E7AF86C006A9A81 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		CAAA011030C67F0000974EF9 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		CABDD47B1E469651007FB1F4 /* CraftStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CraftStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CABDD47E1E469651007FB1F4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		CABDD4831E469651007FB1F4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
@@ -143,6 +151,9 @@
 				CA2DA9BC1EA2EC1C0098A273 /* CustomListViewTableCell.swift */,
 				CA50E62A1EA32B190083CF54 /* TableViewHelper.swift */,
 				CA227DCA1EADD4F600621667 /* WebViewController.swift */,
+				CA5462482C16A34000CF0FFD /* DataExtractSwiftUIView.swift */,
+				CA54624A2C17F03000CF0FFD /* ScanDocuments.swift */,
+				CAAA011030C67F0000974EF9 /* SceneDelegate.swift */,
 			);
 			path = CraftStore;
 			sourceTree = "<group>";
@@ -150,6 +161,7 @@
 		CABDD4921E469651007FB1F4 /* CraftStoreTests */ = {
 			isa = PBXGroup;
 			children = (
+				CA517B4D2E2CB3FD0036A50B /* SearchViewControllerTests.swift */,
 				CABDD4931E469651007FB1F4 /* CraftStoreTests.swift */,
 				CABDD4951E469651007FB1F4 /* Info.plist */,
 			);
@@ -289,8 +301,10 @@
 				CA0E99351E86413C0082CB6E /* ScreenSize.swift in Sources */,
 				CA62F7DB1E622F700085E46F /* MoreViewController.swift in Sources */,
 				CAFA95CC1E99DEEE00366ED0 /* ShareEmailViewController.swift in Sources */,
+				CA54624B2C17F03000CF0FFD /* ScanDocuments.swift in Sources */,
 				CA50E62B1EA32B190083CF54 /* TableViewHelper.swift in Sources */,
 				CA6E09101E7AF09A006A9A81 /* LaunchViewController.swift in Sources */,
+				CA5462492C16A34000CF0FFD /* DataExtractSwiftUIView.swift in Sources */,
 				CA235FAD1E55711200091313 /* ListMyStoreViewController.swift in Sources */,
 				CA235FAB1E556B5000091313 /* SearchViewController.swift in Sources */,
 				CA2DA9BD1EA2EC1C0098A273 /* CustomListViewTableCell.swift in Sources */,
@@ -300,6 +314,7 @@
 				CA227DCB1EADD4F600621667 /* WebViewController.swift in Sources */,
 				CABDD4A21E470164007FB1F4 /* Store.swift in Sources */,
 				CA62F81F1E6D37B10085E46F /* Constants.swift in Sources */,
+				CAAA011130C67F0000974EF9 /* SceneDelegate.swift in Sources */,
 				CA0E99051E7EF9500082CB6E /* RecentSearchViewController.swift in Sources */,
 				CABDD47F1E469651007FB1F4 /* AppDelegate.swift in Sources */,
 			);
@@ -309,6 +324,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA517B4E2E2CB4030036A50B /* SearchViewControllerTests.swift in Sources */,
 				CABDD4941E469651007FB1F4 /* CraftStoreTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -441,7 +457,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
@@ -449,7 +464,7 @@
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -468,7 +483,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
@@ -476,7 +490,7 @@
 				DEVELOPMENT_TEAM = 3X7E6F7ANL;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 3X7E6F7ANL;
 				INFOPLIST_FILE = CraftStore/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -497,6 +511,7 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				INFOPLIST_FILE = CraftStoreTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -515,6 +530,7 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				INFOPLIST_FILE = CraftStoreTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

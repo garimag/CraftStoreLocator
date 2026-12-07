@@ -2,6 +2,19 @@ import XCTest
 @testable import CraftStore
 import CoreLocation
 
+private class MockLocationManager: CLLocationManager {
+    private var mockLocation: CLLocation?
+
+    init(location: CLLocation?) {
+        self.mockLocation = location
+        super.init()
+    }
+
+    override var location: CLLocation? {
+        mockLocation
+    }
+}
+
 class SearchViewControllerTests: XCTestCase {
 
     var sut: SearchViewController!
@@ -27,8 +40,8 @@ class SearchViewControllerTests: XCTestCase {
 
     func testUpdateCurrentLocation_setsCurrentLocation() {
         let mockLocation = CLLocation(latitude: 37.0, longitude: -122.0)
+        sut.locationManager = MockLocationManager(location: mockLocation)
         sut.locationManager.delegate = sut
-        sut.locationManager.location = mockLocation
         sut.updateCurrentLocation()
         XCTAssertEqual(sut.currentLocation.coordinate.latitude, 37.0, accuracy: 0.001)
         XCTAssertEqual(sut.currentLocation.coordinate.longitude, -122.0, accuracy: 0.001)

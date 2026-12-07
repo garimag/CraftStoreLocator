@@ -12,7 +12,6 @@ import CoreLocation
 import Alamofire
 import MessageUI
 //import Toast_Swift
-import Social
 
 class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationManagerDelegate, UITableViewDelegate, UITableViewDataSource, MFMailComposeViewControllerDelegate {
     
@@ -23,7 +22,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     @IBOutlet var mapView: MKMapView!
     @IBOutlet var currentLocationButton: UIButton!
     
-    let locationManager = CLLocationManager()
+    var locationManager = CLLocationManager()
     var longitude = CLLocationDegrees()
     var latitude = CLLocationDegrees()
     var currentLocation = CLLocation()
@@ -59,13 +58,14 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         // code to initialize locationManager
         locationManager.delegate = self
         
+        let screenSize = ScreenSize(view: view)
         mainTableView.isHidden = true
-        mainTableView.frame = CGRect(x: 0, y: 64, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
+        mainTableView.frame = CGRect(x: 0, y: 64, width: screenSize.getScreenWidth(), height: screenSize.getScreenHeight())
         
         listTableView.isHidden = true
-        listTableView.frame = CGRect(x: 0, y: 15, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight() - 55)
+        listTableView.frame = CGRect(x: 0, y: 15, width: screenSize.getScreenWidth(), height: screenSize.getScreenHeight() - 55)
         
-        if CLLocationManager.authorizationStatus() != .authorizedWhenInUse {
+        if locationManager.authorizationStatus != .authorizedWhenInUse {
             locationManager.requestWhenInUseAuthorization()
         } else {
             mapView.showsUserLocation = true
@@ -80,7 +80,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         mainSearchBar1.delegate = self
         self.tabBarController?.tabBar.isHidden = false;
         
-        mapView.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
+        mapView.frame = CGRect(x: 0, y: 0, width: screenSize.getScreenWidth(), height: screenSize.getScreenHeight())
         
         // set navigationbar title, left and right button
         //var imageShare = UIImage(named: #imageLiteral(resourceName: "Share"))
@@ -180,7 +180,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     }
     
     @IBAction func currentLocationButtonClicked(_ sender: UIButton) {
-        if CLLocationManager.authorizationStatus() != .authorizedWhenInUse {
+        if locationManager.authorizationStatus != .authorizedWhenInUse {
             let currentLocationNotSharedPopUp = UIAlertController(title: "Location not enabled", message: "In order to use this feature, you need to authorize Craft Stores to access your current location by changing it in iOS settings.", preferredStyle: .alert)
             
             let defaultAction = UIAlertAction(title: "OK", style: .default) { action -> Void in
@@ -205,21 +205,17 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     }
     
     func reverseGeocode(location: CLLocation) {
-        CLGeocoder().reverseGeocodeLocation(location, completionHandler: {(placemarks, error) -> Void in
-            
-            if error != nil {
-                print("Reverse geocoder failed with error" + (error?.localizedDescription)!)
-                return
+        guard let request = MKReverseGeocodingRequest(location: location) else { return }
+        Task {
+            do {
+                let mapItems = try await request.mapItems
+                if mapItems.isEmpty {
+                    print("Problem with the data received from geocoder")
+                }
+            } catch {
+                print("Reverse geocoder failed with error \(error.localizedDescription)")
             }
-            
-            if (placemarks?.count)! > 0 {
-                let pm = placemarks?[0] as CLPlacemark????
-                //self.mainSearchBar1.text = pm?.postalCode
-            }
-            else {
-                print("Problem with the data received from geocoder")
-            }
-        })
+        }
     }
     
     func locationManager(_ manager: CLLocationManager,
@@ -236,8 +232,8 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
         }
     }
     
-    func locationManager(_ manager: CLLocationManager, didChangeAuthorization status: CLAuthorizationStatus) {
-        guard status == .authorizedWhenInUse else {
+    func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+        guard manager.authorizationStatus == .authorizedWhenInUse else {
             print("Location not enabled")
             return
         }
@@ -286,20 +282,18 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     
     
     func fetchAndShowForUserString(userInput: String) {
-        var coordinate : CLLocationCoordinate2D!
-            CLGeocoder().geocodeAddressString(userInput, completionHandler: { (placemarks, error) in
-                if error != nil {
-                    print(error as Any)
-                    return
-                }
-                if (placemarks?.count)! > 0 {
-                    let placemark = placemarks?[0]
-                    let location = placemark?.location
-                    coordinate = (location?.coordinate)!
+        guard let request = MKGeocodingRequest(addressString: userInput) else { return }
+        Task { [weak self] in
+            do {
+                let mapItems = try await request.mapItems
+                if let coordinate = mapItems.first?.location.coordinate {
                     print("\nlat: \(coordinate.latitude), long: \(coordinate.longitude)")
-                    self.JSONDataFetcherByMiles(lat: coordinate.latitude, long: coordinate.longitude)
+                    self?.JSONDataFetcherByMiles(lat: coordinate.latitude, long: coordinate.longitude)
                 }
-                }) // end of CLGeocoder().geocodeAddressString
+            } catch {
+                print(error)
+            }
+        }
     }
     
     func zommToFitMapAnnotation() {
@@ -388,13 +382,14 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
             downloadTasks.forEach { $0.cancel() } }
         
         AF.request(strSearchUrl, method: .post, parameters: json, encoding: JSONEncoding.default, headers: nil)
-            .responseJSON{ response in
+            .responseData { response in
                 print("Alamo \(response.result)")
-                if let JSON = response.value {
-                    print("JSON \(JSON)")
+                if case .success(let data) = response.result,
+                   let jsonObject = try? JSONSerialization.jsonObject(with: data) {
+                    print("JSON \(jsonObject)")
                     // empty stores array before loading data of next search
                     self.stores.removeAll()
-                    if let array = response.value as? [[String: Any]] {
+                    if let array = jsonObject as? [[String: Any]] {
                         if array.count > 0 {
                             for index in 0...array.count-1 {
                                 if let store1 = Store.fromJSON([array[index]]) {
@@ -426,7 +421,7 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
                     }
                 }
                 self.listTableView.reloadData()
-        }// end of responseJSON
+        }// end of responseData
     }
     
     var store1 = [Store]()
@@ -525,14 +520,19 @@ class SearchViewController: UIViewController, UISearchBarDelegate, CLLocationMan
     @objc func rightBarButtonItemClicked() {
         let alertController = UIAlertController(title: "Share", message: nil, preferredStyle: UIAlertController.Style.actionSheet)
         
-        let facebookAction = UIAlertAction(title: "Facebook", style: UIAlertAction.Style.default, handler: {(alert :UIAlertAction!) in
-            let vc = SLComposeViewController(forServiceType:SLServiceTypeFacebook)
-            vc?.add(UIImage(named: "AppIcon.png")!)
-            vc?.add(URL(string: "https://appsto.re/us/uLJAjb.i"))
-            //vc?.setInitialText("Hi Friends,I found this awesome Craft Stores Locator app. Check it out on iPhone/iPad!")
-            self.present(vc!, animated: true, completion: nil)
+        let shareAction = UIAlertAction(title: "Share App", style: UIAlertAction.Style.default, handler: { _ in
+            var items: [Any] = []
+            if let image = UIImage(named: "AppIcon.png") {
+                items.append(image)
+            }
+            if let url = URL(string: "https://appsto.re/us/uLJAjb.i") {
+                items.append(url)
+            }
+            let activityVC = UIActivityViewController(activityItems: items, applicationActivities: nil)
+            activityVC.popoverPresentationController?.barButtonItem = self.navigationItem.rightBarButtonItem
+            self.present(activityVC, animated: true, completion: nil)
         })
-        alertController.addAction(facebookAction)
+        alertController.addAction(shareAction)
         
         let emailAction = UIAlertAction(title: "Email", style: UIAlertAction.Style.default, handler: {(alert :UIAlertAction!) in
             self.ShareUsingEmail(subject: "Craft Stores Finder App", messageBody: "Hi, \n\n I found this app to conveniently search craft stores. Check it out! \n\n https://appsto.re/us/uLJAjb.i")

@@ -8,7 +8,6 @@
 
 import UIKit
 import MapKit
-import Contacts
 
 class Store: NSObject, MKAnnotation {
     
@@ -51,26 +50,26 @@ class Store: NSObject, MKAnnotation {
     }
     
 
-        // annotation callout info button opens this mapItem in Maps app
+    // annotation callout info button opens this mapItem in Maps app
     func mapItem() -> MKMapItem {
-        let addressDictionary = [String(CNPostalAddressStreetKey): subtitle]
-        let placemark = MKPlacemark(coordinate: coordinate, addressDictionary: addressDictionary as! [String : Any])
-        
-        let mapItem = MKMapItem(placemark: placemark)
+        let location = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
+        let fullAddress = "\(address), \(city), \(state) \(zip)"
+        let mkAddress = MKAddress(fullAddress: fullAddress, shortAddress: subtitle ?? address)
+        let mapItem = MKMapItem(location: location, address: mkAddress)
         mapItem.name = address
-        
+
         return mapItem
     }
-    
+
     // pinTintColor for name: Michaels, Joann, Other
-    func pinTintColor() -> UIColor  {
+    func pinTintColor() -> UIColor {
         switch type {
         case "Michaels":
-            return MKPinAnnotationView.redPinColor()
+            return .systemRed
         case "Joann":
-            return MKPinAnnotationView.purplePinColor()
+            return .systemPurple
         default:
-            return MKPinAnnotationView.greenPinColor()
+            return .systemGreen
         }
     }
     

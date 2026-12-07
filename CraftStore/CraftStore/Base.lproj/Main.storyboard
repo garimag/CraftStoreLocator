@@ -52,7 +52,7 @@
         <!--Search View Controller-->
         <scene sceneID="p4o-CK-TuN">
             <objects>
-                <viewController id="v17-GS-bsq" customClass="SearchViewController" customModule="CraftStore" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="SearchViewController" id="v17-GS-bsq" customClass="SearchViewController" customModule="CraftStore" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="JaB-5f-vUv"/>
                         <viewControllerLayoutGuide type="bottom" id="Dgt-K8-852"/>

@@ -36,15 +36,16 @@ class ListMyStoreViewController: UIViewController, UITextFieldDelegate, UITextVi
     }
     
     func convertAddressToCoordinate(address: String) {
-        let location: String = address
-        let geocoder = CLGeocoder()
-        geocoder.geocodeAddressString(location) { [weak self] placemarks, error in
-            if let placemark = placemarks?.first, let location = placemark.location {
-                let mark = MKPlacemark(placemark: placemark)
-                let addresstocoordinate: String
-                addresstocoordinate = "\(mark.coordinate.latitude)" + ", \(mark.coordinate.longitude)"
-                print(addresstocoordinate)
-                
+        guard let request = MKGeocodingRequest(addressString: address) else { return }
+        Task {
+            do {
+                let mapItems = try await request.mapItems
+                if let coordinate = mapItems.first?.location.coordinate {
+                    let addresstocoordinate = "\(coordinate.latitude), \(coordinate.longitude)"
+                    print(addresstocoordinate)
+                }
+            } catch {
+                print(error)
             }
         }
     }

@@ -22,7 +22,8 @@ class RecentSearchViewController: UIViewController, UITableViewDelegate, UITable
         recentSearchTable.delegate = self
         recentSearchTable.dataSource = self
         recentSearchTable.center.x = self.view.center.x
-        recentSearchTable.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
+        let screenSize = ScreenSize(view: view)
+        recentSearchTable.frame = CGRect(x: 0, y: 0, width: screenSize.getScreenWidth(), height: screenSize.getScreenHeight())
         self.recentSearchTable.contentInset = UIEdgeInsets(top: 64,left: 0,bottom: 0,right: 0);
     }
     
@@ -39,15 +40,8 @@ class RecentSearchViewController: UIViewController, UITableViewDelegate, UITable
             cell.textLabel?.text = "My Current Location"
         }
         else {
-            if (readRecentSearchArray.count > 0) {
-                for i in 0...readRecentSearchArray.count-1 {
-                    if (indexPath.count <= readRecentSearchArray.count) {
-                        cell.textLabel?.text = readRecentSearchArray[indexPath.row] as String
-                    }
-                }
-                //for j in readRecentSearchArray.count...10 {
-                //    cell.textLabel?.text = ""
-                //}
+            if indexPath.row < readRecentSearchArray.count {
+                cell.textLabel?.text = readRecentSearchArray[indexPath.row] as String
             }
         }
         

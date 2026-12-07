@@ -18,7 +18,8 @@ class WebViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         webViewWK.center.x = view.center.x
-        webViewWK.frame = CGRect(x: 0, y: 0, width: ScreenSize().getScreenWidth(), height: ScreenSize().getScreenHeight())
+        let screenSize = ScreenSize(view: view)
+        webViewWK.frame = CGRect(x: 0, y: 0, width: screenSize.getScreenWidth(), height: screenSize.getScreenHeight())
         
         let about = JSONFetcher().about
         let privacy = JSONFetcher().privacy

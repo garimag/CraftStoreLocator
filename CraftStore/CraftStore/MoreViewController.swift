@@ -57,9 +57,8 @@ class MoreViewController: UIViewController, UITableViewDelegate, UITableViewData
             self.performSegue(withIdentifier: moreSegueIdentifier, sender: self)
         }
         else if (row == 1) {
-            let url  = NSURL(string: "https://itunes.apple.com/us/app/craft-stores/id1231698260?ls=1&mt=8&action=write-review")
-            if UIApplication.shared.canOpenURL(url! as URL) == true  {
-                UIApplication.shared.open(url! as URL, options: [:], completionHandler: nil)
+            if let url = URL(string: "https://itunes.apple.com/us/app/craft-stores/id1231698260?ls=1&mt=8&action=write-review") {
+                UIApplication.shared.open(url, options: [:], completionHandler: nil)
             }
         }
         else {
